@@ -25,7 +25,7 @@ const D = {
     912692100,
     1010258255,
     740489228,
-    215516047
+    241909396
   ],
   "monica_fb": [
     784151895,
@@ -39,7 +39,7 @@ const D = {
     912692100,
     1010258255,
     740489228,
-    215516047
+    241909396
   ],
   "juni_fb": [
     447399255,
@@ -53,7 +53,7 @@ const D = {
     720312363,
     663214600,
     565691102,
-    159316743
+    179418270
   ],
   "dewi_bal": [
     0,
@@ -67,7 +67,7 @@ const D = {
     982889268,
     1337851661,
     827646661,
-    376551802
+    394008558
   ],
   "monica_bal": [
     0,
@@ -81,7 +81,7 @@ const D = {
     982889268,
     1337851661,
     827646661,
-    376551802
+    394008558
   ],
   "juni_bal": [
     0,
@@ -95,24 +95,24 @@ const D = {
     433170066,
     346627072,
     253435503,
-    113351535
+    131322706
   ],
   "target_h1": 1800000000,
   "target_h2": 2000000000,
-  "partial_day": 9,
+  "partial_day": 10,
   "days_in_month": 31,
   "top10": [
     {
       "n": "BAMBU BALI ULUWATU",
       "cls": "A",
       "sp": "Juni",
-      "rev": 3269873508
+      "rev": 3270873508
     },
     {
       "n": "PARADISUS BY MELIA NUSA DUA",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 3232111763
+      "rev": 3257282033
     },
     {
       "n": "PT. GRAHA ALAM LESTARI",
@@ -124,13 +124,13 @@ const D = {
       "n": "INTERCONTINENTAL BALI RESORT",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1860396391
+      "rev": 1865801391
     },
     {
       "n": "HILTON HOTEL",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1603946857
+      "rev": 1604701812
     },
     {
       "n": "CONRAD HOTEL",
@@ -142,13 +142,13 @@ const D = {
       "n": "BULGARI",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1081552233
+      "rev": 1071980233
     },
     {
       "n": "MERUSAKA NUSA DUA",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1031764177
+      "rev": 1032075403
     },
     {
       "n": "TABU ULUWATU",
@@ -160,49 +160,49 @@ const D = {
       "n": "FOUR SEASON RESORT BALI",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 680815191
+      "rev": 683436813
     }
   ],
   "dewi_top10": [
     {
       "n": "INTERCONTINENTAL BALI RESORT",
-      "rev": 1860396391,
-      "pct": 16.71
+      "rev": 1865801391,
+      "pct": 16.72
     },
     {
       "n": "HILTON HOTEL",
-      "rev": 1349616310,
-      "pct": 12.12
+      "rev": 1350371264,
+      "pct": 12.1
     },
     {
       "n": "CONRAD HOTEL",
       "rev": 1330674591,
-      "pct": 11.95
+      "pct": 11.93
     },
     {
       "n": "MERUSAKA NUSA DUA",
-      "rev": 1031764177,
-      "pct": 9.27
+      "rev": 1032075403,
+      "pct": 9.25
     },
     {
       "n": "MOVENPICK",
-      "rev": 545962961,
-      "pct": 4.9
+      "rev": 548314313,
+      "pct": 4.91
     },
     {
       "n": "PT. GRAHA ALAM LESTARI",
       "rev": 431344234,
-      "pct": 3.88
+      "pct": 3.87
     },
     {
       "n": "NUSA DUA BEACH HOTEL",
       "rev": 401399993,
-      "pct": 3.61
+      "pct": 3.6
     },
     {
       "n": "THE LAGUNA",
       "rev": 384337794,
-      "pct": 3.45
+      "pct": 3.44
     },
     {
       "n": "RITZ CARLTON",
@@ -211,50 +211,50 @@ const D = {
     },
     {
       "n": "SOFITEL BALI ND BEACH RESORT",
-      "rev": 311985204,
-      "pct": 2.8
+      "rev": 317390610,
+      "pct": 2.84
     }
   ],
   "monica_top10": [
     {
       "n": "INTERCONTINENTAL BALI RESORT",
-      "rev": 1860396391,
-      "pct": 16.71
+      "rev": 1865801391,
+      "pct": 16.72
     },
     {
       "n": "HILTON HOTEL",
-      "rev": 1349616310,
-      "pct": 12.12
+      "rev": 1350371264,
+      "pct": 12.1
     },
     {
       "n": "CONRAD HOTEL",
       "rev": 1330674591,
-      "pct": 11.95
+      "pct": 11.93
     },
     {
       "n": "MERUSAKA NUSA DUA",
-      "rev": 1031764177,
-      "pct": 9.27
+      "rev": 1032075403,
+      "pct": 9.25
     },
     {
       "n": "MOVENPICK",
-      "rev": 545962961,
-      "pct": 4.9
+      "rev": 548314313,
+      "pct": 4.91
     },
     {
       "n": "PT. GRAHA ALAM LESTARI",
       "rev": 431344234,
-      "pct": 3.88
+      "pct": 3.87
     },
     {
       "n": "NUSA DUA BEACH HOTEL",
       "rev": 401399993,
-      "pct": 3.61
+      "pct": 3.6
     },
     {
       "n": "THE LAGUNA",
       "rev": 384337794,
-      "pct": 3.45
+      "pct": 3.44
     },
     {
       "n": "RITZ CARLTON",
@@ -263,55 +263,55 @@ const D = {
     },
     {
       "n": "SOFITEL BALI ND BEACH RESORT",
-      "rev": 311985204,
-      "pct": 2.8
+      "rev": 317390610,
+      "pct": 2.84
     }
   ],
   "juni_top10": [
     {
       "n": "BAMBU BALI ULUWATU",
-      "rev": 3269873508,
-      "pct": 42.02
+      "rev": 3270873508,
+      "pct": 41.93
     },
     {
       "n": "TABU ULUWATU",
       "rev": 986200155,
-      "pct": 12.67
+      "pct": 12.64
     },
     {
       "n": "NOURISH UNGASAN",
-      "rev": 592600322,
-      "pct": 7.62
+      "rev": 593172394,
+      "pct": 7.6
     },
     {
       "n": "PT BALI PAWIWAHAN (COCO ROTI)",
-      "rev": 328199811,
-      "pct": 4.22
+      "rev": 337352964,
+      "pct": 4.32
     },
     {
       "n": "VIVRE CATERING",
-      "rev": 270722523,
-      "pct": 3.48
+      "rev": 275947749,
+      "pct": 3.54
     },
     {
       "n": "NOURISH CAFE",
       "rev": 270397752,
-      "pct": 3.48
+      "pct": 3.47
     },
     {
       "n": "LOSTERIA LABUAN SAIT",
-      "rev": 179018015,
-      "pct": 2.3
+      "rev": 180436934,
+      "pct": 2.31
     },
     {
       "n": "ART CAFE BUMBU BALI",
       "rev": 170132788,
-      "pct": 2.19
+      "pct": 2.18
     },
     {
       "n": "PT BALI PAWIWAHAN",
       "rev": 163873282,
-      "pct": 2.11
+      "pct": 2.1
     },
     {
       "n": "PT. KHARISMA ANUGRAH JAWARA ABADI (SAVAYA BALI)",
@@ -322,103 +322,103 @@ const D = {
   "dewi_top5": [
     {
       "n": "INTERCONTINENTAL BALI RESORT",
-      "rev": 1860396391,
-      "pct": 16.71
+      "rev": 1865801391,
+      "pct": 16.72
     },
     {
       "n": "HILTON HOTEL",
-      "rev": 1349616310,
-      "pct": 12.12
+      "rev": 1350371264,
+      "pct": 12.1
     },
     {
       "n": "CONRAD HOTEL",
       "rev": 1330674591,
-      "pct": 11.95
+      "pct": 11.93
     },
     {
       "n": "MERUSAKA NUSA DUA",
-      "rev": 1031764177,
-      "pct": 9.27
+      "rev": 1032075403,
+      "pct": 9.25
     },
     {
       "n": "MOVENPICK",
-      "rev": 545962961,
-      "pct": 4.9
+      "rev": 548314313,
+      "pct": 4.91
     }
   ],
   "monica_top5": [
     {
       "n": "INTERCONTINENTAL BALI RESORT",
-      "rev": 1860396391,
-      "pct": 16.71
+      "rev": 1865801391,
+      "pct": 16.72
     },
     {
       "n": "HILTON HOTEL",
-      "rev": 1349616310,
-      "pct": 12.12
+      "rev": 1350371264,
+      "pct": 12.1
     },
     {
       "n": "CONRAD HOTEL",
       "rev": 1330674591,
-      "pct": 11.95
+      "pct": 11.93
     },
     {
       "n": "MERUSAKA NUSA DUA",
-      "rev": 1031764177,
-      "pct": 9.27
+      "rev": 1032075403,
+      "pct": 9.25
     },
     {
       "n": "MOVENPICK",
-      "rev": 545962961,
-      "pct": 4.9
+      "rev": 548314313,
+      "pct": 4.91
     }
   ],
   "juni_top5": [
     {
       "n": "BAMBU BALI ULUWATU",
-      "rev": 3269873508,
-      "pct": 42.02
+      "rev": 3270873508,
+      "pct": 41.93
     },
     {
       "n": "TABU ULUWATU",
       "rev": 986200155,
-      "pct": 12.67
+      "pct": 12.64
     },
     {
       "n": "NOURISH UNGASAN",
-      "rev": 592600322,
-      "pct": 7.62
+      "rev": 593172394,
+      "pct": 7.6
     },
     {
       "n": "PT BALI PAWIWAHAN (COCO ROTI)",
-      "rev": 328199811,
-      "pct": 4.22
+      "rev": 337352964,
+      "pct": 4.32
     },
     {
       "n": "VIVRE CATERING",
-      "rev": 270722523,
-      "pct": 3.48
+      "rev": 275947749,
+      "pct": 3.54
     }
   ],
   "abc": [
     {
       "cls": "A",
       "accs": 26,
-      "rev": 23410936522,
+      "rev": 23478636696,
       "pct": 0.797,
       "strat": "Top 20% — Protect & Grow"
     },
     {
       "cls": "B",
       "accs": 37,
-      "rev": 4483405534,
+      "rev": 4494325645,
       "pct": 0.153,
       "strat": "Middle — Upsell"
     },
     {
       "cls": "C",
       "accs": 157,
-      "rev": 1481022639,
+      "rev": 1484325157,
       "pct": 0.05,
       "strat": "Long tail — Review"
     }
@@ -427,12 +427,12 @@ const D = {
     "A": [
       {
         "n": "BAMBU BALI ULUWATU",
-        "rev": 3269873508,
+        "rev": 3270873508,
         "sp": "Juni"
       },
       {
         "n": "PARADISUS BY MELIA NUSA DUA",
-        "rev": 3232111763,
+        "rev": 3257282033,
         "sp": "Dewi"
       },
       {
@@ -442,12 +442,12 @@ const D = {
       },
       {
         "n": "INTERCONTINENTAL BALI RESORT",
-        "rev": 1860396391,
+        "rev": 1865801391,
         "sp": "Dewi"
       },
       {
         "n": "HILTON HOTEL",
-        "rev": 1603946857,
+        "rev": 1604701812,
         "sp": "Dewi"
       },
       {
@@ -457,12 +457,12 @@ const D = {
       },
       {
         "n": "BULGARI",
-        "rev": 1081552233,
+        "rev": 1071980233,
         "sp": "Dewi"
       },
       {
         "n": "MERUSAKA NUSA DUA",
-        "rev": 1031764177,
+        "rev": 1032075403,
         "sp": "Dewi"
       },
       {
@@ -472,22 +472,22 @@ const D = {
       },
       {
         "n": "FOUR SEASON RESORT BALI",
-        "rev": 680815191,
+        "rev": 683436813,
         "sp": "Dewi"
       },
       {
         "n": "NOURISH UNGASAN",
-        "rev": 592600322,
+        "rev": 593172394,
         "sp": "Juni"
       },
       {
         "n": "THE WESTIN RESORT NUSA DUA",
-        "rev": 587905329,
+        "rev": 591493305,
         "sp": "Dewi"
       },
       {
         "n": "MOVENPICK",
-        "rev": 545962961,
+        "rev": 548314313,
         "sp": "Dewi"
       },
       {
@@ -507,7 +507,7 @@ const D = {
       },
       {
         "n": "YUKI ULUWATU",
-        "rev": 374760010,
+        "rev": 380954605,
         "sp": "Juni"
       },
       {
@@ -517,17 +517,17 @@ const D = {
       },
       {
         "n": "LOSTERIA LABUAN SAIT",
-        "rev": 343633042,
+        "rev": 345051961,
         "sp": "Juni"
       },
       {
         "n": "ULU CLIFF HOUSE",
-        "rev": 334509898,
+        "rev": 340988682,
         "sp": "Juni"
       },
       {
         "n": "PT BALI PAWIWAHAN (COCO ROTI)",
-        "rev": 328199811,
+        "rev": 337352964,
         "sp": "Juni"
       },
       {
@@ -537,8 +537,13 @@ const D = {
       },
       {
         "n": "SOFITEL BALI ND BEACH RESORT",
-        "rev": 311985204,
+        "rev": 317390610,
         "sp": "Dewi"
+      },
+      {
+        "n": "PETRA BINGIN",
+        "rev": 279826356,
+        "sp": "Juni"
       },
       {
         "n": "GRAND HYATT NUSA DUA",
@@ -546,13 +551,8 @@ const D = {
         "sp": "Dewi"
       },
       {
-        "n": "PETRA BINGIN",
-        "rev": 278204734,
-        "sp": "Juni"
-      },
-      {
         "n": "VIVRE CATERING",
-        "rev": 270722523,
+        "rev": 275947749,
         "sp": "Juni"
       }
     ],
@@ -564,7 +564,7 @@ const D = {
       },
       {
         "n": "AYODYA RESORT BALI",
-        "rev": 262573022,
+        "rev": 265420309,
         "sp": "Dewi"
       },
       {
@@ -579,7 +579,7 @@ const D = {
       },
       {
         "n": "OSTERIA LUNA ULUWATU",
-        "rev": 207187302,
+        "rev": 207482302,
         "sp": "Juni"
       },
       {
@@ -604,12 +604,12 @@ const D = {
       },
       {
         "n": "ST REGIS",
-        "rev": 149455692,
+        "rev": 149826763,
         "sp": "Dewi"
       },
       {
         "n": "LOSTERIA JIMBARAN",
-        "rev": 145758461,
+        "rev": 146659362,
         "sp": "Juni"
       },
       {
@@ -624,7 +624,7 @@ const D = {
       },
       {
         "n": "THE BENCH BREWERY ULUWATU",
-        "rev": 134628918,
+        "rev": 136791080,
         "sp": "Juni"
       },
       {
@@ -634,7 +634,7 @@ const D = {
       },
       {
         "n": "PENINSULA BEACH RESORT",
-        "rev": 110974280,
+        "rev": 112227882,
         "sp": "Dewi"
       },
       {
@@ -644,7 +644,7 @@ const D = {
       },
       {
         "n": "BALI TROPIC RESORT & SPA",
-        "rev": 101865631,
+        "rev": 101964730,
         "sp": "Dewi"
       },
       {
@@ -679,7 +679,7 @@ const D = {
       },
       {
         "n": "PT ULU ARTISAN EATS",
-        "rev": 81707208,
+        "rev": 83076578,
         "sp": "Juni"
       },
       {
@@ -699,7 +699,7 @@ const D = {
       },
       {
         "n": "GLAMP NUSA BALI",
-        "rev": 71927879,
+        "rev": 73549500,
         "sp": "Dewi"
       },
       {
@@ -775,13 +775,13 @@ const D = {
         "sp": "Dewi"
       },
       {
-        "n": "HOLIDAY INN TANJUNG BENOA",
-        "rev": 40867464,
+        "n": "LA JOYA BALANGAN",
+        "rev": 41552515,
         "sp": "Dewi"
       },
       {
-        "n": "LA JOYA BALANGAN",
-        "rev": 39930893,
+        "n": "HOLIDAY INN TANJUNG BENOA",
+        "rev": 40867464,
         "sp": "Dewi"
       },
       {
@@ -980,13 +980,13 @@ const D = {
         "sp": "Juni"
       },
       {
-        "n": "CAVO BAR & BISTRO",
-        "rev": 10215676,
+        "n": "LE YANANDRA RESORT BALI",
+        "rev": 10350000,
         "sp": "Juni"
       },
       {
-        "n": "LE YANANDRA RESORT BALI",
-        "rev": 9900000,
+        "n": "CAVO BAR & BISTRO",
+        "rev": 10215676,
         "sp": "Juni"
       },
       {
@@ -1040,6 +1040,11 @@ const D = {
         "sp": "Dewi"
       },
       {
+        "n": "ARTISAN BINGIN",
+        "rev": 7562703,
+        "sp": "Juni"
+      },
+      {
         "n": "ROLLING FORK ULUWATU",
         "rev": 7526847,
         "sp": "Juni"
@@ -1082,11 +1087,6 @@ const D = {
       {
         "n": "MIMOSA",
         "rev": 6659460,
-        "sp": "Juni"
-      },
-      {
-        "n": "ARTISAN BINGIN",
-        "rev": 6654595,
         "sp": "Juni"
       },
       {
@@ -1190,13 +1190,13 @@ const D = {
         "sp": "Juni"
       },
       {
-        "n": "BENDEGA RESTAURANT JIMBARAN",
-        "rev": 3252581,
+        "n": "SUGAR ROCK",
+        "rev": 3459459,
         "sp": "Juni"
       },
       {
-        "n": "SUGAR ROCK",
-        "rev": 3171171,
+        "n": "BENDEGA RESTAURANT JIMBARAN",
+        "rev": 3252581,
         "sp": "Juni"
       },
       {
@@ -1321,7 +1321,7 @@ const D = {
       },
       {
         "n": "AYU BAKERY",
-        "rev": 1553819,
+        "rev": 1588319,
         "sp": "Juni"
       },
       {
@@ -1640,6 +1640,10 @@ const D = {
         "rev": 1621622
       },
       {
+        "n": "Masterista Syrup Butterscotch 850 Ml",
+        "rev": 198198
+      },
+      {
         "n": "Artisan Pure Matcha (500Gr/Pack)",
         "rev": 185586
       },
@@ -1657,10 +1661,6 @@ const D = {
       },
       {
         "n": "Masterista Syrup Premium Hazelnut 850 Ml",
-        "rev": 99099
-      },
-      {
-        "n": "Masterista Syrup Butterscotch 850 Ml",
         "rev": 99099
       }
     ],
@@ -1685,7 +1685,7 @@ const D = {
       },
       {
         "n": "Premium Minced Beef (2.5kg/pack)",
-        "rev": 378758000
+        "rev": 379758000
       },
       {
         "n": "Mcphee Tenderloin Import",
@@ -1761,7 +1761,7 @@ const D = {
       },
       {
         "n": "BALIAN Crate Still 330 ml (Deposit)",
-        "rev": 44590000
+        "rev": 41300000
       },
       {
         "n": "BALIAN Glass Sparkling (330 ml x 20)",
@@ -1769,15 +1769,15 @@ const D = {
       },
       {
         "n": "BALIAN Return Bottle Glass 330 ml (Deposit)",
-        "rev": 37170000
+        "rev": 35610000
       },
       {
         "n": "BALIAN Crate Still 750 ml (Deposit)",
-        "rev": 26880000
+        "rev": 24430000
       },
       {
         "n": "BALIAN Return Bottle Glass 750 ml (Deposit)",
-        "rev": 17480000
+        "rev": 16130000
       },
       {
         "n": "Tepung Ninja @25Kg/Sack",
@@ -1785,7 +1785,7 @@ const D = {
       },
       {
         "n": "BALIAN Crate Sparkling 330 ml (Deposit)",
-        "rev": 12460000
+        "rev": 12110000
       }
     ],
     "CAFE MADE BAKERY": [
@@ -1969,11 +1969,11 @@ const D = {
       },
       {
         "n": "BALIAN Glass Still (330 ml x 20)",
-        "rev": 33405405
+        "rev": 34378378
       },
       {
         "n": "BALIAN Glass Sparkling (330 ml x 20)",
-        "rev": 22054054
+        "rev": 22702702
       },
       {
         "n": "Tepung Double Zero @25Kg/Sack",
@@ -1992,8 +1992,8 @@ const D = {
         "rev": 8335000
       },
       {
-        "n": "Flavour Artisan - Belgian Signature Dark Chocolate (80 Cocoa%)  500gr",
-        "rev": 3827027
+        "n": "BALIAN Crate Still 330 ml (Deposit)",
+        "rev": 3850000
       }
     ],
     "GORGONZOLA RESTAURANT": [
@@ -2103,7 +2103,7 @@ const D = {
       },
       {
         "n": "Bergold Shredded Pizza Topping Mozzarella",
-        "rev": 431130623
+        "rev": 431741434
       },
       {
         "n": "Borello Rump",
@@ -2111,7 +2111,7 @@ const D = {
       },
       {
         "n": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
-        "rev": 106418929
+        "rev": 106563073
       },
       {
         "n": "BALIAN Glass Still (330 ml x 20)",
@@ -2209,11 +2209,11 @@ const D = {
       },
       {
         "n": "English Breakfast@50TB/Box",
-        "rev": 41230000
+        "rev": 44080000
       },
       {
         "n": "Chamomile Dream @50Tb/Box",
-        "rev": 32800000
+        "rev": 34500000
       }
     ],
     "JIMBARAN BAY BEACH": [
@@ -2345,7 +2345,7 @@ const D = {
     "LE YANANDRA RESORT BALI": [
       {
         "n": "Tepung Double Zero 1kg/pack",
-        "rev": 9900000
+        "rev": 10350000
       }
     ],
     "LOLAS ULUWATU": [
@@ -2361,7 +2361,7 @@ const D = {
       },
       {
         "n": "BALIAN Glass Still (330 ml x 20)",
-        "rev": 35603603
+        "rev": 36180179
       },
       {
         "n": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
@@ -2369,7 +2369,7 @@ const D = {
       },
       {
         "n": "BALIAN Glass Sparkling (330 ml x 20)",
-        "rev": 18648648
+        "rev": 18972973
       },
       {
         "n": "BALIAN Glass Still (330 ml x 12)",
@@ -2403,7 +2403,7 @@ const D = {
       },
       {
         "n": "Tepung Double Zero @25Kg/Sack",
-        "rev": 98189188
+        "rev": 99608107
       },
       {
         "n": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
@@ -2545,7 +2545,7 @@ const D = {
       },
       {
         "n": "RICH CREME WHIPING CREAM 800G POUCH",
-        "rev": 25097243
+        "rev": 25183243
       },
       {
         "n": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)",
@@ -2575,7 +2575,7 @@ const D = {
       },
       {
         "n": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
-        "rev": 44108110
+        "rev": 46405407
       },
       {
         "n": "Amron Tenderloin Whole",
@@ -2645,7 +2645,7 @@ const D = {
     "NOURISH UNGASAN": [
       {
         "n": "DP Mozzarella 2.5Kg",
-        "rev": 546042772
+        "rev": 546614844
       },
       {
         "n": "Tepung Double Zero @25Kg/Sack",
@@ -2691,7 +2691,7 @@ const D = {
     "PARADISUS BY MELIA NUSA DUA": [
       {
         "n": "BALIAN Glass Still (750 ml x 12)",
-        "rev": 1058300525
+        "rev": 1066214039
       },
       {
         "n": "BALIAN Glass Still (330 ml x 20)",
@@ -2699,7 +2699,7 @@ const D = {
       },
       {
         "n": "BALIAN Glass Sparkling (750 ml x 12)",
-        "rev": 404708092
+        "rev": 409086470
       },
       {
         "n": "BALIAN Glass Sparkling (330 ml x 20)",
@@ -2707,11 +2707,11 @@ const D = {
       },
       {
         "n": "Tepung Double Zero @25Kg/Sack",
-        "rev": 232924325
+        "rev": 236802703
       },
       {
         "n": "BALIAN Crate Still 750 ml (Deposit)",
-        "rev": 54530000
+        "rev": 58730000
       },
       {
         "n": "BALIAN Crate Still 330 ml (Deposit)",
@@ -2723,11 +2723,11 @@ const D = {
       },
       {
         "n": "BALIAN Return Bottle Glass 750 ml (Deposit)",
-        "rev": 34812500
+        "rev": 37512500
       },
       {
         "n": "BALIAN Crate Sparkling 750 ml (Deposit)",
-        "rev": 21420000
+        "rev": 23520000
       }
     ],
     "PASTA MARCO JIMBARAN": [
@@ -2785,7 +2785,7 @@ const D = {
     "PENINSULA BEACH RESORT": [
       {
         "n": "Allana Tenderloin Whole",
-        "rev": 22048050
+        "rev": 22545300
       },
       {
         "n": "Crr Rock'n Super Crispy Jakets Spicy Wedges 10Kg/Ctn",
@@ -2801,7 +2801,7 @@ const D = {
       },
       {
         "n": "Pristine Classic Cooking Cream 1 Lt",
-        "rev": 10891892
+        "rev": 11243244
       },
       {
         "n": "Midfield Rump",
@@ -2820,8 +2820,8 @@ const D = {
         "rev": 3348800
       },
       {
-        "n": "ECT Tenderloin Import",
-        "rev": 2345000
+        "n": "Emborg Cream Cheese 1.5Kg",
+        "rev": 2632500
       }
     ],
     "PIZZERIA ITALIA UNGASAN": [
@@ -2941,7 +2941,7 @@ const D = {
     "PT BALI PAWIWAHAN (COCO ROTI)": [
       {
         "n": "Tepung Pita Emas @25Kg/Sack",
-        "rev": 214199099
+        "rev": 223352253
       },
       {
         "n": "Canary Lactic Butter Sheet 10Kg/Ctn",
@@ -2971,11 +2971,11 @@ const D = {
     "PT ULU ARTISAN EATS": [
       {
         "n": "Tepung Hime @25Kg/Sack",
-        "rev": 45523424
+        "rev": 46109010
       },
       {
         "n": "Tepung Double Zero @25Kg/Sack",
-        "rev": 34450451
+        "rev": 35234235
       },
       {
         "n": "BALIAN Glass Still (750 ml x 12)",
@@ -3211,7 +3211,7 @@ const D = {
     "SOFITEL BALI ND BEACH RESORT": [
       {
         "n": "Tepung 00 Fusion @25Kg",
-        "rev": 214738739
+        "rev": 220144144
       },
       {
         "n": "Bergold Shredded Pizza Topping Mozzarella",
@@ -3261,11 +3261,11 @@ const D = {
       },
       {
         "n": "Tepung Ninja @25Kg/Sack",
-        "rev": 28576576
+        "rev": 28846847
       },
       {
         "n": "Tepung Easymix Fish n Chips 1kg/pack",
-        "rev": 1512000
+        "rev": 1612800
       },
       {
         "n": "Tepung 00 Fusion @25Kg",
@@ -3279,7 +3279,7 @@ const D = {
     "SUGAR ROCK": [
       {
         "n": "Tepung Double Zero @25Kg/Sack",
-        "rev": 3171171
+        "rev": 3459459
       }
     ],
     "TERAS KOTA COFFEE EATRY": [
@@ -3375,7 +3375,7 @@ const D = {
       },
       {
         "n": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)",
-        "rev": 95599080
+        "rev": 99187056
       },
       {
         "n": "BALIAN Glass Still (330 ml x 12)",
@@ -3433,7 +3433,7 @@ const D = {
     "VIVRE CATERING": [
       {
         "n": "Tepung 00 Fusion @25Kg",
-        "rev": 270722523
+        "rev": 275947749
       }
     ],
     "VOUK HOTEL": [
@@ -3681,7 +3681,7 @@ const D = {
     "GLAMP NUSA BALI": [
       {
         "n": "BALIAN Glass Still (750 ml x 12)",
-        "rev": 21567568
+        "rev": 23189189
       },
       {
         "n": "BALIAN Glass Still (330 ml x 20)",
@@ -3951,15 +3951,15 @@ const D = {
     "ULU CLIFF HOUSE": [
       {
         "n": "BALIAN Glass Still (750 ml x 12)",
-        "rev": 168789189
+        "rev": 171599999
       },
       {
         "n": "BALIAN Glass Sparkling (750 ml x 12)",
-        "rev": 57059459
+        "rev": 58270270
       },
       {
         "n": "BALIAN Glass Still (330 ml x 20)",
-        "rev": 38630630
+        "rev": 40792792
       },
       {
         "n": "BALIAN Glass Sparkling (330 ml x 20)",
@@ -3971,7 +3971,7 @@ const D = {
       },
       {
         "n": "Tepung Double Zero @25Kg/Sack",
-        "rev": 11505000
+        "rev": 11800000
       },
       {
         "n": "BALIAN Return Bottle Glass 750 ml (Deposit)",
@@ -4175,7 +4175,7 @@ const D = {
       },
       {
         "n": "Tepung Double Zero @25Kg/Sack",
-        "rev": 17700000
+        "rev": 17995000
       },
       {
         "n": "BALIAN Glass Still (330 ml x 20)",
@@ -4209,7 +4209,7 @@ const D = {
     "PETRA BINGIN": [
       {
         "n": "BALIAN Glass Still (750 ml x 12)",
-        "rev": 125837836
+        "rev": 127459458
       },
       {
         "n": "BALIAN Glass Sparkling (750 ml x 12)",
@@ -4417,11 +4417,11 @@ const D = {
     "THE BENCH BREWERY ULUWATU": [
       {
         "n": "BALIAN Glass Still (750 ml x 12)",
-        "rev": 96972973
+        "rev": 98378378
       },
       {
         "n": "BALIAN Glass Sparkling (750 ml x 12)",
-        "rev": 27545946
+        "rev": 28302702
       },
       {
         "n": "BALIAN Crate Still 750 ml (Deposit)",
@@ -4455,11 +4455,11 @@ const D = {
     "YUKI ULUWATU": [
       {
         "n": "BALIAN Glass Still (750 ml x 12)",
-        "rev": 228094065
+        "rev": 232667038
       },
       {
         "n": "BALIAN Glass Sparkling (750 ml x 12)",
-        "rev": 90810810
+        "rev": 92432431
       },
       {
         "n": "BALIAN Glass Still (330 ml x 20)",
@@ -4781,19 +4781,19 @@ const D = {
     "LA JOYA BALANGAN": [
       {
         "n": "BALIAN Glass Still (750 ml x 12)",
-        "rev": 15729730
+        "rev": 16216217
       },
       {
         "n": "BALIAN Glass Still (330 ml x 20)",
-        "rev": 7459460
+        "rev": 7945946
       },
       {
         "n": "BALIAN Glass Sparkling (750 ml x 12)",
-        "rev": 6648649
+        "rev": 6972973
       },
       {
         "n": "BALIAN Glass Sparkling (330 ml x 20)",
-        "rev": 4054054
+        "rev": 4378379
       },
       {
         "n": "BALIAN Return Bottle Glass 750 ml (Deposit)",
@@ -5098,6 +5098,10 @@ const D = {
       {
         "n": "Masterista Dark Chocolate 800Gr",
         "rev": 148500
+      },
+      {
+        "n": "Tepung Easymix Fish n Chips 1kg/pack",
+        "rev": 34500
       }
     ],
     "BB52 LABUAN SAIT": [
@@ -5309,7 +5313,7 @@ const D = {
     "ARTISAN BINGIN": [
       {
         "n": "BALIAN Glass Still (750 ml x 12)",
-        "rev": 3178379
+        "rev": 4086487
       },
       {
         "n": "BALIAN Glass Sparkling (750 ml x 12)",
@@ -5620,12 +5624,12 @@ const D = {
         "rev": 21732431
       },
       {
-        "n": "Flavourista Syrup Vanilla 1000 Ml",
-        "rev": 14702702
+        "n": "Masterista Syrup Melon Cream 850 Ml",
+        "rev": 15499098
       },
       {
-        "n": "Masterista Syrup Melon Cream 850 Ml",
-        "rev": 14488288
+        "n": "Flavourista Syrup Vanilla 1000 Ml",
+        "rev": 14702702
       },
       {
         "n": "Flavourista Syrup Lychee 1000 Ml",
@@ -5637,7 +5641,7 @@ const D = {
       },
       {
         "n": "Flavourista Syrup Green Apple 1000 Ml",
-        "rev": 7711711
+        "rev": 8576576
       },
       {
         "n": "Masterista Syrup Grenadine 850 Ml",
@@ -6116,11 +6120,11 @@ const D = {
         "rev": 101081
       },
       {
-        "n": "Classic Black Tea @50TB/Box",
+        "n": "Pure Olong Tea @50Tb/box",
         "rev": 96027
       },
       {
-        "n": "Pure Olong Tea @50Tb/box",
+        "n": "Classic Black Tea @50TB/Box",
         "rev": 96027
       }
     ],
@@ -6204,12 +6208,12 @@ const D = {
   "products": [
     {
       "n": "Allana Tenderloin Whole",
-      "rev": 1984924053,
+      "rev": 1985421303,
       "cust": 14
     },
     {
       "n": "Tepung Double Zero @25Kg/Sack",
-      "rev": 1944877975,
+      "rev": 1951837345,
       "cust": 71
     },
     {
@@ -6219,22 +6223,22 @@ const D = {
     },
     {
       "n": "Tepung Hime @25Kg/Sack",
-      "rev": 846235232,
+      "rev": 846820818,
       "cust": 17
     },
     {
       "n": "Tepung 00 Fusion @25Kg",
-      "rev": 724292614,
+      "rev": 734923245,
       "cust": 19
     },
     {
       "n": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)",
-      "rev": 688056052,
+      "rev": 691644028,
       "cust": 5
     },
     {
       "n": "DP Mozzarella 2.5Kg",
-      "rev": 662745470,
+      "rev": 663317542,
       "cust": 2
     },
     {
@@ -7211,13 +7215,13 @@ const D = {
       "n": "INTERCONTINENTAL BALI RESORT",
       "prod": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)",
       "cls": "A",
-      "rev": 1860396391
+      "rev": 1865801391
     },
     {
       "n": "HILTON HOTEL",
       "prod": "MAMAS BELLY RIND ON SB OUT (SKIN ON) 3-5KG/PACK",
       "cls": "A",
-      "rev": 1349616310
+      "rev": 1350371264
     },
     {
       "n": "CONRAD HOTEL",
@@ -7229,13 +7233,13 @@ const D = {
       "n": "MERUSAKA NUSA DUA",
       "prod": "Allana Tenderloin Whole",
       "cls": "A",
-      "rev": 1031764177
+      "rev": 1032075403
     },
     {
       "n": "MOVENPICK",
       "prod": "Gold Box Melange Butter MP331",
       "cls": "A",
-      "rev": 545962961
+      "rev": 548314313
     },
     {
       "n": "PT. GRAHA ALAM LESTARI",
@@ -7255,13 +7259,13 @@ const D = {
       "n": "INTERCONTINENTAL BALI RESORT",
       "prod": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)",
       "cls": "A",
-      "rev": 1860396391
+      "rev": 1865801391
     },
     {
       "n": "HILTON HOTEL",
       "prod": "MAMAS BELLY RIND ON SB OUT (SKIN ON) 3-5KG/PACK",
       "cls": "A",
-      "rev": 1349616310
+      "rev": 1350371264
     },
     {
       "n": "CONRAD HOTEL",
@@ -7273,13 +7277,13 @@ const D = {
       "n": "MERUSAKA NUSA DUA",
       "prod": "Allana Tenderloin Whole",
       "cls": "A",
-      "rev": 1031764177
+      "rev": 1032075403
     },
     {
       "n": "MOVENPICK",
       "prod": "Gold Box Melange Butter MP331",
       "cls": "A",
-      "rev": 545962961
+      "rev": 548314313
     },
     {
       "n": "PT. GRAHA ALAM LESTARI",
@@ -7299,7 +7303,7 @@ const D = {
       "n": "BAMBU BALI ULUWATU",
       "prod": "Friboi Brazil Tenderloin Whole",
       "cls": "A",
-      "rev": 3269873508
+      "rev": 3270873508
     },
     {
       "n": "TABU ULUWATU",
@@ -7311,19 +7315,19 @@ const D = {
       "n": "NOURISH UNGASAN",
       "prod": "DP Mozzarella 2.5Kg",
       "cls": "A",
-      "rev": 592600322
+      "rev": 593172394
     },
     {
       "n": "PT BALI PAWIWAHAN (COCO ROTI)",
       "prod": "Tepung Pita Emas @25Kg/Sack",
       "cls": "A",
-      "rev": 328199811
+      "rev": 337352964
     },
     {
       "n": "VIVRE CATERING",
       "prod": "Tepung 00 Fusion @25Kg",
       "cls": "A",
-      "rev": 270722523
+      "rev": 275947749
     },
     {
       "n": "NOURISH CAFE",
@@ -7335,7 +7339,7 @@ const D = {
       "n": "LOSTERIA LABUAN SAIT",
       "prod": "BALIAN Glass Still (330 ml x 20)",
       "cls": "A",
-      "rev": 179018015
+      "rev": 180436934
     }
   ],
   "opps": [
@@ -7345,7 +7349,7 @@ const D = {
       "sp": "Juni",
       "cls": "A",
       "skus": 15,
-      "ytd": 3269873508,
+      "ytd": 3270873508,
       "act": "Buys F&B but no Balian - cross-sell opportunity!"
     },
     {
@@ -7354,7 +7358,7 @@ const D = {
       "sp": "Dewi",
       "cls": "A",
       "skus": 35,
-      "ytd": 1860396391,
+      "ytd": 1865801391,
       "act": "Buys F&B but no Balian - cross-sell opportunity!"
     },
     {
@@ -7372,7 +7376,7 @@ const D = {
       "sp": "Dewi",
       "cls": "A",
       "skus": 21,
-      "ytd": 1031764177,
+      "ytd": 1032075403,
       "act": "Buys F&B but no Balian - cross-sell opportunity!"
     },
     {
@@ -7425,7 +7429,7 @@ const D = {
       "n": "ULU CLIFF HOUSE",
       "cls": "A",
       "sp": "Juni",
-      "drop": 71
+      "drop": 72
     },
     {
       "n": "PETRA BINGIN",
@@ -7443,11 +7447,11 @@ const D = {
       "n": "THE BENCH BREWERY ULUWATU",
       "cls": "B",
       "sp": "Juni",
-      "drop": 46
+      "drop": 47
     },
     {
-      "n": "GLAMP NUSA BALI",
-      "cls": "B",
+      "n": "RITZ CARLTON",
+      "cls": "A",
       "sp": "Dewi",
       "drop": 38
     }
@@ -7545,13 +7549,13 @@ const D = {
       "n": "BAMBU BALI ULUWATU",
       "cls": "A",
       "sp": "Juni",
-      "rev": 3269873507.7897162
+      "rev": 3270873507.7897162
     },
     {
       "n": "PARADISUS BY MELIA NUSA DUA",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 3232111762.7691894
+      "rev": 3257282032.7691894
     },
     {
       "n": "PT. GRAHA ALAM LESTARI",
@@ -7563,13 +7567,13 @@ const D = {
       "n": "INTERCONTINENTAL BALI RESORT",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1860396391.2897637
+      "rev": 1865801391.2897637
     },
     {
       "n": "HILTON HOTEL",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1603946856.75
+      "rev": 1604701811.71
     },
     {
       "n": "CONRAD HOTEL",
@@ -7581,25 +7585,25 @@ const D = {
       "n": "BULGARI",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1081552232.779567
+      "rev": 1071980232.7795669
     },
     {
       "n": "MERUSAKA NUSA DUA",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1031764177.4400721
+      "rev": 1032075402.670072
     },
     {
       "n": "FOUR SEASON RESORT BALI",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 680815191.36
+      "rev": 683436812.96
     },
     {
       "n": "NOURISH UNGASAN",
       "cls": "A",
       "sp": "Juni",
-      "rev": 592600321.544842
+      "rev": 593172393.5948421
     }
   ],
   "aov_drops": [
