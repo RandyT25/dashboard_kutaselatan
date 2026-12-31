@@ -25,7 +25,7 @@ const D = {
     912692100,
     1010258255,
     740489228,
-    946863054
+    953142686
   ],
   "monica_fb": [
     784151895,
@@ -39,7 +39,7 @@ const D = {
     912692100,
     1010258255,
     740489228,
-    946863054
+    953142686
   ],
   "juni_fb": [
     447399255,
@@ -53,7 +53,7 @@ const D = {
     720312363,
     663214600,
     565691102,
-    578273176
+    579390294
   ],
   "dewi_bal": [
     0,
@@ -67,7 +67,7 @@ const D = {
     982889268,
     1337851661,
     827646661,
-    1383749348
+    1383949348
   ],
   "monica_bal": [
     0,
@@ -81,7 +81,7 @@ const D = {
     982889268,
     1337851661,
     827646661,
-    1383749348
+    1383949348
   ],
   "juni_bal": [
     0,
@@ -167,7 +167,7 @@ const D = {
     {
       "n": "INTERCONTINENTAL BALI RESORT",
       "rev": 1935535059,
-      "pct": 16.32
+      "pct": 16.31
     },
     {
       "n": "HILTON HOTEL",
@@ -177,7 +177,7 @@ const D = {
     {
       "n": "CONRAD HOTEL",
       "rev": 1385347564,
-      "pct": 11.68
+      "pct": 11.67
     },
     {
       "n": "MERUSAKA NUSA DUA",
@@ -206,8 +206,8 @@ const D = {
     },
     {
       "n": "RITZ CARLTON",
-      "rev": 377546309,
-      "pct": 3.18
+      "rev": 383825941,
+      "pct": 3.23
     },
     {
       "n": "SOFITEL BALI ND BEACH RESORT",
@@ -219,7 +219,7 @@ const D = {
     {
       "n": "INTERCONTINENTAL BALI RESORT",
       "rev": 1935535059,
-      "pct": 16.32
+      "pct": 16.31
     },
     {
       "n": "HILTON HOTEL",
@@ -229,7 +229,7 @@ const D = {
     {
       "n": "CONRAD HOTEL",
       "rev": 1385347564,
-      "pct": 11.68
+      "pct": 11.67
     },
     {
       "n": "MERUSAKA NUSA DUA",
@@ -258,8 +258,8 @@ const D = {
     },
     {
       "n": "RITZ CARLTON",
-      "rev": 377546309,
-      "pct": 3.18
+      "rev": 383825941,
+      "pct": 3.23
     },
     {
       "n": "SOFITEL BALI ND BEACH RESORT",
@@ -271,7 +271,7 @@ const D = {
     {
       "n": "BAMBU BALI ULUWATU",
       "rev": 3456936811,
-      "pct": 42.16
+      "pct": 42.15
     },
     {
       "n": "TABU ULUWATU",
@@ -323,7 +323,7 @@ const D = {
     {
       "n": "INTERCONTINENTAL BALI RESORT",
       "rev": 1935535059,
-      "pct": 16.32
+      "pct": 16.31
     },
     {
       "n": "HILTON HOTEL",
@@ -333,7 +333,7 @@ const D = {
     {
       "n": "CONRAD HOTEL",
       "rev": 1385347564,
-      "pct": 11.68
+      "pct": 11.67
     },
     {
       "n": "MERUSAKA NUSA DUA",
@@ -350,7 +350,7 @@ const D = {
     {
       "n": "INTERCONTINENTAL BALI RESORT",
       "rev": 1935535059,
-      "pct": 16.32
+      "pct": 16.31
     },
     {
       "n": "HILTON HOTEL",
@@ -360,7 +360,7 @@ const D = {
     {
       "n": "CONRAD HOTEL",
       "rev": 1385347564,
-      "pct": 11.68
+      "pct": 11.67
     },
     {
       "n": "MERUSAKA NUSA DUA",
@@ -377,7 +377,7 @@ const D = {
     {
       "n": "BAMBU BALI ULUWATU",
       "rev": 3456936811,
-      "pct": 42.16
+      "pct": 42.15
     },
     {
       "n": "TABU ULUWATU",
@@ -404,7 +404,7 @@ const D = {
     {
       "cls": "A",
       "accs": 26,
-      "rev": 25306118777,
+      "rev": 25312398409,
       "pct": 0.796,
       "strat": "Top 20% — Protect & Grow"
     },
@@ -418,8 +418,8 @@ const D = {
     {
       "cls": "C",
       "accs": 163,
-      "rev": 1635810306,
-      "pct": 0.051,
+      "rev": 1637127423,
+      "pct": 0.052,
       "strat": "Long tail — Review"
     }
   ],
@@ -512,7 +512,7 @@ const D = {
       },
       {
         "n": "RITZ CARLTON",
-        "rev": 377546309,
+        "rev": 383825941,
         "sp": "Dewi"
       },
       {
@@ -816,7 +816,7 @@ const D = {
       },
       {
         "n": "WHITE ROCK",
-        "rev": 28539723,
+        "rev": 29656840,
         "sp": "Juni"
       },
       {
@@ -1225,6 +1225,11 @@ const D = {
         "sp": "Juni"
       },
       {
+        "n": "SUNRISE AVENTUS HOTEL NUSA DUA",
+        "rev": 3008108,
+        "sp": "Dewi"
+      },
+      {
         "n": "WIZZMIE JIMBARAN",
         "rev": 2917189,
         "sp": "Juni"
@@ -1237,11 +1242,6 @@ const D = {
       {
         "n": "ARMATERRA HOTEL",
         "rev": 2905000,
-        "sp": "Dewi"
-      },
-      {
-        "n": "SUNRISE AVENTUS HOTEL NUSA DUA",
-        "rev": 2808108,
         "sp": "Dewi"
       },
       {
@@ -4961,7 +4961,7 @@ const D = {
       },
       {
         "n": "Borello Topside",
-        "rev": 96981447
+        "rev": 101729547
       },
       {
         "n": "EMBORG Brie Cheese 125 Gr",
@@ -4969,7 +4969,7 @@ const D = {
       },
       {
         "n": "Armando Linguine 500 Gr/Pack",
-        "rev": 9863063
+        "rev": 11088288
       },
       {
         "n": "DE CECCO Linguine No 13",
@@ -4981,7 +4981,7 @@ const D = {
       },
       {
         "n": "Armando Fettuccine 500 Gr/Pack",
-        "rev": 3154955
+        "rev": 3461261
       }
     ],
     "RUPA COFFEE": [
@@ -5175,7 +5175,7 @@ const D = {
       },
       {
         "n": "Tepung Double Zero @25Kg/Sack",
-        "rev": 4540541
+        "rev": 5657658
       },
       {
         "n": "Tepung Beruang Biru 25Kg 044",
@@ -5387,7 +5387,7 @@ const D = {
       },
       {
         "n": "BALIAN Crate Still 330 ml (Deposit)",
-        "rev": 350000
+        "rev": 490000
       },
       {
         "n": "BALIAN Glass Sparkling (330 ml x 20)",
@@ -5395,7 +5395,7 @@ const D = {
       },
       {
         "n": "BALIAN Return Bottle Glass 330 ml (Deposit)",
-        "rev": 210000
+        "rev": 270000
       },
       {
         "n": "BALIAN Crate Sparkling 330 ml (Deposit)",
@@ -6490,7 +6490,7 @@ const D = {
   "products": [
     {
       "n": "Tepung Double Zero @25Kg/Sack",
-      "rev": 2109907165,
+      "rev": 2111024282,
       "cust": 71
     },
     {
@@ -7700,7 +7700,7 @@ const D = {
       "n": "RITZ CARLTON",
       "cls": "A",
       "sp": "Dewi",
-      "drop": 40
+      "drop": 41
     }
   ],
   "recovery": [
