@@ -1,4 +1,4 @@
-const CACHE = 'horeca-ks-v13';
+const CACHE = 'horeca-ks-v14';
 const ASSETS = [
   './',
   './index.html',
@@ -23,7 +23,7 @@ self.addEventListener('activate', e => {
 });
 
 self.addEventListener('fetch', e => {
-  const isData = /\/data(-20\d\d)?\.js/.test(e.request.url);
+  const isData = new URL(e.request.url).origin === location.origin; // pages and data: network first
   if (isData) {
     // Network-first for data.js — always load fresh, fall back to cache offline
     e.respondWith(

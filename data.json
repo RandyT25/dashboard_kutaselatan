@@ -1,0 +1,1636 @@
+{
+  "generated_at": "2027-01-02T10:18:13",
+  "months": [
+    "January*"
+  ],
+  "partial_month": "January*",
+  "monthly_totals": [
+    75987719.37997201
+  ],
+  "grand_total": 75987719.379972,
+  "run_rate": 0,
+  "monthly_target": 1696584444,
+  "target_progress_pct": 0.0,
+  "monthly_targets": [
+    1696584444
+  ],
+  "current_month_target": 1696584444,
+  "current_month_actual": 75987719.37997201,
+  "current_month_progress_pct": 4.478864559244538,
+  "current_month_elapsed_days": 2,
+  "current_month_total_days": 31,
+  "current_month_estimated": 1177809650.3895662,
+  "current_month_estimated_pct": 69.42240066829035,
+  "customer_count": 26,
+  "product_count": 24,
+  "top5_pct_of_total": 66.54303916815174,
+  "top10_pct_of_total": 87.587928540369,
+  "customers": [
+    {
+      "name": "BAMBU BALI ULUWATU",
+      "monthly": [
+        23874500.0
+      ],
+      "products": [
+        {
+          "name": "Premium Minced Beef (2.5kg/pack)",
+          "category": "Frozen Meat",
+          "monthly": [
+            2500000.0
+          ],
+          "total": 2500000.0
+        },
+        {
+          "name": "Naturafrig Brazil Tenderloin import",
+          "category": "Other",
+          "monthly": [
+            21374500.0
+          ],
+          "total": 21374500.0
+        }
+      ],
+      "total": 23874500.0,
+      "rank": 1,
+      "pct_of_total": 31.418892677403576,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "CONRAD HOTEL",
+      "monthly": [
+        9666666.62
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            9666666.62
+          ],
+          "total": 9666666.62
+        }
+      ],
+      "total": 9666666.62,
+      "rank": 2,
+      "pct_of_total": 12.721353790949323,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "RITZ CARLTON",
+      "monthly": [
+        6266031.5
+      ],
+      "products": [
+        {
+          "name": "Borello Topside",
+          "category": "Frozen Meat",
+          "monthly": [
+            4734500.0
+          ],
+          "total": 4734500.0
+        },
+        {
+          "name": "Armando Fettuccine 500 Gr/Pack",
+          "category": "Dry Goods",
+          "monthly": [
+            306306.3
+          ],
+          "total": 306306.3
+        },
+        {
+          "name": "Armando Linguine 500 Gr/Pack",
+          "category": "Dry Goods",
+          "monthly": [
+            1225225.2
+          ],
+          "total": 1225225.2
+        }
+      ],
+      "total": 6266031.5,
+      "rank": 3,
+      "pct_of_total": 8.246110754643245,
+      "product_count": 3,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "INTERCONTINENTAL BALI RESORT",
+      "monthly": [
+        5582464.07
+      ],
+      "products": [
+        {
+          "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
+          "category": "Beverage",
+          "monthly": [
+            273000.0
+          ],
+          "total": 273000.0
+        },
+        {
+          "name": "Amroon Tenderloin Whole",
+          "category": "Frozen Meat",
+          "monthly": [
+            1345500.0
+          ],
+          "total": 1345500.0
+        },
+        {
+          "name": "Isabi Smoked Salmon Slice 1Kg/Pack",
+          "category": "Frozen Sea Food",
+          "monthly": [
+            3963964.07
+          ],
+          "total": 3963964.07
+        }
+      ],
+      "total": 5582464.07,
+      "rank": 4,
+      "pct_of_total": 7.346534565783223,
+      "product_count": 3,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "THE WESTIN RESORT NUSA DUA",
+      "monthly": [
+        5174875.68
+      ],
+      "products": [
+        {
+          "name": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)",
+          "category": "Frozen Meat",
+          "monthly": [
+            3499200.0
+          ],
+          "total": 3499200.0
+        },
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            1675675.68
+          ],
+          "total": 1675675.68
+        }
+      ],
+      "total": 5174875.68,
+      "rank": 5,
+      "pct_of_total": 6.810147379372378,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "WHITE ROCK",
+      "monthly": [
+        4468468.48
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            4468468.48
+          ],
+          "total": 4468468.48
+        }
+      ],
+      "total": 4468468.48,
+      "rank": 6,
+      "pct_of_total": 5.8805140047113325,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "PT ULU ARTISAN EATS",
+      "monthly": [
+        3711711.809987
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            783783.809997
+          ],
+          "total": 783783.809997
+        },
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            2927927.99999
+          ],
+          "total": 2927927.99999
+        }
+      ],
+      "total": 3711711.809987,
+      "rank": 7,
+      "pct_of_total": 4.884620620638461,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "NOURISH UNGASAN",
+      "monthly": [
+        3148648.539999
+      ],
+      "products": [
+        {
+          "name": "DP Mozzarella 2.5Kg",
+          "category": "Dairy",
+          "monthly": [
+            2860360.25
+          ],
+          "total": 2860360.25
+        },
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            288288.289999
+          ],
+          "total": 288288.289999
+        }
+      ],
+      "total": 3148648.539999,
+      "rank": 8,
+      "pct_of_total": 4.143628162143377,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "ROYAL TULIP SPRINGHILL RESORT JIMBARAN",
+      "monthly": [
+        3062702.65
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            2360000.0
+          ],
+          "total": 2360000.0
+        },
+        {
+          "name": "Pristine Classic Whip Topping 1 Lt",
+          "category": "Dairy",
+          "monthly": [
+            540540.5
+          ],
+          "total": 540540.5
+        },
+        {
+          "name": "Pristine Classic Cooking Cream 1 Lt",
+          "category": "Dairy",
+          "monthly": [
+            162162.15
+          ],
+          "total": 162162.15
+        }
+      ],
+      "total": 3062702.65,
+      "rank": 9,
+      "pct_of_total": 4.0305231884709425,
+      "product_count": 3,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "GRAND HYATT NUSA DUA",
+      "monthly": [
+        1600000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            1600000.0
+          ],
+          "total": 1600000.0
+        }
+      ],
+      "total": 1600000.0,
+      "rank": 10,
+      "pct_of_total": 2.1056033962531457,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "PT. GEMILANG KARYA KULINER (PLAGOO)",
+      "monthly": [
+        1486486.5
+      ],
+      "products": [
+        {
+          "name": "Premium Hash Brown 5x2Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            1486486.5
+          ],
+          "total": 1486486.5
+        }
+      ],
+      "total": 1486486.5,
+      "rank": 11,
+      "pct_of_total": 1.956219389302782,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "GOURMET GARAGE (PT. WAHANA BOGA NUSANTARA)",
+      "monthly": [
+        910000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            590000.0
+          ],
+          "total": 590000.0
+        },
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            320000.0
+          ],
+          "total": 320000.0
+        }
+      ],
+      "total": 910000.0,
+      "rank": 12,
+      "pct_of_total": 1.1975619316189765,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "MIMOSA",
+      "monthly": [
+        832432.439988
+      ],
+      "products": [
+        {
+          "name": "Pristine Classic Cooking Cream 1 Lt",
+          "category": "Dairy",
+          "monthly": [
+            832432.439988
+          ],
+          "total": 832432.439988
+        }
+      ],
+      "total": 832432.439988,
+      "rank": 13,
+      "pct_of_total": 1.0954828579937659,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "ELOK CAFE ULUWATU",
+      "monthly": [
+        789000.0
+      ],
+      "products": [
+        {
+          "name": "THE ALTERNATIVE Barista Soy Milk 1 Lt",
+          "category": "Beverage",
+          "monthly": [
+            243000.0
+          ],
+          "total": 243000.0
+        },
+        {
+          "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
+          "category": "Beverage",
+          "monthly": [
+            546000.0
+          ],
+          "total": 546000.0
+        }
+      ],
+      "total": 789000.0,
+      "rank": 14,
+      "pct_of_total": 1.0383256747773324,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "PENINSULA BEACH RESORT",
+      "monthly": [
+        715650.0
+      ],
+      "products": [
+        {
+          "name": "Amroon Tenderloin Whole",
+          "category": "Frozen Meat",
+          "monthly": [
+            715650.0
+          ],
+          "total": 715650.0
+        }
+      ],
+      "total": 715650.0,
+      "rank": 15,
+      "pct_of_total": 0.9417969190803522,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "TT BEACH CLUB",
+      "monthly": [
+        697810.81
+      ],
+      "products": [
+        {
+          "name": "THE ALTERNATIVE Barista Oat Milk 1 Lt",
+          "category": "Beverage",
+          "monthly": [
+            273000.0
+          ],
+          "total": 273000.0
+        },
+        {
+          "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
+          "category": "Beverage",
+          "monthly": [
+            273000.0
+          ],
+          "total": 273000.0
+        },
+        {
+          "name": "Masterista Original Matcha 800Gr",
+          "category": "Beverage",
+          "monthly": [
+            151810.81
+          ],
+          "total": 151810.81
+        }
+      ],
+      "total": 697810.81,
+      "rank": 16,
+      "pct_of_total": 0.9183205071738492,
+      "product_count": 3,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "PARADISUS BY MELIA NUSA DUA",
+      "monthly": [
+        654000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Japanese Tempura 1kg/pack",
+          "category": "Flour Mip",
+          "monthly": [
+            654000.0
+          ],
+          "total": 654000.0
+        }
+      ],
+      "total": 654000.0,
+      "rank": 17,
+      "pct_of_total": 0.8606653882184732,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "PT. KHARISMA ANUGRAH JAWARA ABADI (SAVAYA BALI)",
+      "monthly": [
+        654000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Japanese Tempura 1kg/pack",
+          "category": "Flour Mip",
+          "monthly": [
+            654000.0
+          ],
+          "total": 654000.0
+        }
+      ],
+      "total": 654000.0,
+      "rank": 18,
+      "pct_of_total": 0.8606653882184732,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "ST REGIS",
+      "monthly": [
+        554054.06
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            279279.28
+          ],
+          "total": 279279.28
+        },
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            274774.78
+          ],
+          "total": 274774.78
+        }
+      ],
+      "total": 554054.06,
+      "rank": 19,
+      "pct_of_total": 0.7291363190274026,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "PENINSULA BAY RESORT",
+      "monthly": [
+        455855.86
+      ],
+      "products": [
+        {
+          "name": "Emborg Pizza Topping 2.3 Kg",
+          "category": "Dairy",
+          "monthly": [
+            455855.86
+          ],
+          "total": 455855.86
+        }
+      ],
+      "total": 455855.86,
+      "rank": 20,
+      "pct_of_total": 0.5999072793861865,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "GOOSEBERRY RESTAURANT",
+      "monthly": [
+        320000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            320000.0
+          ],
+          "total": 320000.0
+        }
+      ],
+      "total": 320000.0,
+      "rank": 21,
+      "pct_of_total": 0.42112067925062907,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "ACALA BAR BISTRO",
+      "monthly": [
+        295000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            295000.0
+          ],
+          "total": 295000.0
+        }
+      ],
+      "total": 295000.0,
+      "rank": 22,
+      "pct_of_total": 0.3882206261841737,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "BARTOLO LABUAN SAIT",
+      "monthly": [
+        295000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            295000.0
+          ],
+          "total": 295000.0
+        }
+      ],
+      "total": 295000.0,
+      "rank": 23,
+      "pct_of_total": 0.3882206261841737,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "BON BON COFFEE EATRY",
+      "monthly": [
+        274774.77
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            274774.77
+          ],
+          "total": 274774.77
+        }
+      ],
+      "total": 274774.77,
+      "rank": 24,
+      "pct_of_total": 0.3616041805729231,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "MERUSAKA NUSA DUA",
+      "monthly": [
+        258000.0
+      ],
+      "products": [
+        {
+          "name": "RICH CREME WHIPING CREAM 800G POUCH",
+          "category": "Other",
+          "monthly": [
+            258000.0
+          ],
+          "total": 258000.0
+        }
+      ],
+      "total": 258000.0,
+      "rank": 25,
+      "pct_of_total": 0.33952854764581974,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "AYAPI ASIAN FODIZ",
+      "monthly": [
+        239585.589998
+      ],
+      "products": [
+        {
+          "name": "Flavorista Matcha (1000Gr/Pack)",
+          "category": "Beverage",
+          "monthly": [
+            86306.309999
+          ],
+          "total": 86306.309999
+        },
+        {
+          "name": "Flavorista Taro (1000Gr/Pack)",
+          "category": "Beverage",
+          "monthly": [
+            72500.0
+          ],
+          "total": 72500.0
+        },
+        {
+          "name": "Ice Shaken Pink Lava 1.000 Gr",
+          "category": "Beverage",
+          "monthly": [
+            80779.279999
+          ],
+          "total": 80779.279999
+        }
+      ],
+      "total": 239585.589998,
+      "rank": 26,
+      "pct_of_total": 0.31529514499568906,
+      "product_count": 3,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    }
+  ],
+  "at_risk": [],
+  "upsell_targets": [
+    {
+      "name": "BAMBU BALI ULUWATU",
+      "monthly": [
+        23874500.0
+      ],
+      "products": [
+        {
+          "name": "Premium Minced Beef (2.5kg/pack)",
+          "category": "Frozen Meat",
+          "monthly": [
+            2500000.0
+          ],
+          "total": 2500000.0
+        },
+        {
+          "name": "Naturafrig Brazil Tenderloin import",
+          "category": "Other",
+          "monthly": [
+            21374500.0
+          ],
+          "total": 21374500.0
+        }
+      ],
+      "total": 23874500.0,
+      "rank": 1,
+      "pct_of_total": 31.418892677403576,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "CONRAD HOTEL",
+      "monthly": [
+        9666666.62
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            9666666.62
+          ],
+          "total": 9666666.62
+        }
+      ],
+      "total": 9666666.62,
+      "rank": 2,
+      "pct_of_total": 12.721353790949323,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "THE WESTIN RESORT NUSA DUA",
+      "monthly": [
+        5174875.68
+      ],
+      "products": [
+        {
+          "name": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)",
+          "category": "Frozen Meat",
+          "monthly": [
+            3499200.0
+          ],
+          "total": 3499200.0
+        },
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            1675675.68
+          ],
+          "total": 1675675.68
+        }
+      ],
+      "total": 5174875.68,
+      "rank": 5,
+      "pct_of_total": 6.810147379372378,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "WHITE ROCK",
+      "monthly": [
+        4468468.48
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            4468468.48
+          ],
+          "total": 4468468.48
+        }
+      ],
+      "total": 4468468.48,
+      "rank": 6,
+      "pct_of_total": 5.8805140047113325,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "PT ULU ARTISAN EATS",
+      "monthly": [
+        3711711.809987
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            783783.809997
+          ],
+          "total": 783783.809997
+        },
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            2927927.99999
+          ],
+          "total": 2927927.99999
+        }
+      ],
+      "total": 3711711.809987,
+      "rank": 7,
+      "pct_of_total": 4.884620620638461,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "A"
+    },
+    {
+      "name": "NOURISH UNGASAN",
+      "monthly": [
+        3148648.539999
+      ],
+      "products": [
+        {
+          "name": "DP Mozzarella 2.5Kg",
+          "category": "Dairy",
+          "monthly": [
+            2860360.25
+          ],
+          "total": 2860360.25
+        },
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            288288.289999
+          ],
+          "total": 288288.289999
+        }
+      ],
+      "total": 3148648.539999,
+      "rank": 8,
+      "pct_of_total": 4.143628162143377,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "GRAND HYATT NUSA DUA",
+      "monthly": [
+        1600000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            1600000.0
+          ],
+          "total": 1600000.0
+        }
+      ],
+      "total": 1600000.0,
+      "rank": 10,
+      "pct_of_total": 2.1056033962531457,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "PT. GEMILANG KARYA KULINER (PLAGOO)",
+      "monthly": [
+        1486486.5
+      ],
+      "products": [
+        {
+          "name": "Premium Hash Brown 5x2Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            1486486.5
+          ],
+          "total": 1486486.5
+        }
+      ],
+      "total": 1486486.5,
+      "rank": 11,
+      "pct_of_total": 1.956219389302782,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "GOURMET GARAGE (PT. WAHANA BOGA NUSANTARA)",
+      "monthly": [
+        910000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            590000.0
+          ],
+          "total": 590000.0
+        },
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            320000.0
+          ],
+          "total": 320000.0
+        }
+      ],
+      "total": 910000.0,
+      "rank": 12,
+      "pct_of_total": 1.1975619316189765,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "MIMOSA",
+      "monthly": [
+        832432.439988
+      ],
+      "products": [
+        {
+          "name": "Pristine Classic Cooking Cream 1 Lt",
+          "category": "Dairy",
+          "monthly": [
+            832432.439988
+          ],
+          "total": 832432.439988
+        }
+      ],
+      "total": 832432.439988,
+      "rank": 13,
+      "pct_of_total": 1.0954828579937659,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "ELOK CAFE ULUWATU",
+      "monthly": [
+        789000.0
+      ],
+      "products": [
+        {
+          "name": "THE ALTERNATIVE Barista Soy Milk 1 Lt",
+          "category": "Beverage",
+          "monthly": [
+            243000.0
+          ],
+          "total": 243000.0
+        },
+        {
+          "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
+          "category": "Beverage",
+          "monthly": [
+            546000.0
+          ],
+          "total": 546000.0
+        }
+      ],
+      "total": 789000.0,
+      "rank": 14,
+      "pct_of_total": 1.0383256747773324,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "PENINSULA BEACH RESORT",
+      "monthly": [
+        715650.0
+      ],
+      "products": [
+        {
+          "name": "Amroon Tenderloin Whole",
+          "category": "Frozen Meat",
+          "monthly": [
+            715650.0
+          ],
+          "total": 715650.0
+        }
+      ],
+      "total": 715650.0,
+      "rank": 15,
+      "pct_of_total": 0.9417969190803522,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "B"
+    },
+    {
+      "name": "PARADISUS BY MELIA NUSA DUA",
+      "monthly": [
+        654000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Japanese Tempura 1kg/pack",
+          "category": "Flour Mip",
+          "monthly": [
+            654000.0
+          ],
+          "total": 654000.0
+        }
+      ],
+      "total": 654000.0,
+      "rank": 17,
+      "pct_of_total": 0.8606653882184732,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "PT. KHARISMA ANUGRAH JAWARA ABADI (SAVAYA BALI)",
+      "monthly": [
+        654000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Japanese Tempura 1kg/pack",
+          "category": "Flour Mip",
+          "monthly": [
+            654000.0
+          ],
+          "total": 654000.0
+        }
+      ],
+      "total": 654000.0,
+      "rank": 18,
+      "pct_of_total": 0.8606653882184732,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "ST REGIS",
+      "monthly": [
+        554054.06
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            279279.28
+          ],
+          "total": 279279.28
+        },
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            274774.78
+          ],
+          "total": 274774.78
+        }
+      ],
+      "total": 554054.06,
+      "rank": 19,
+      "pct_of_total": 0.7291363190274026,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "PENINSULA BAY RESORT",
+      "monthly": [
+        455855.86
+      ],
+      "products": [
+        {
+          "name": "Emborg Pizza Topping 2.3 Kg",
+          "category": "Dairy",
+          "monthly": [
+            455855.86
+          ],
+          "total": 455855.86
+        }
+      ],
+      "total": 455855.86,
+      "rank": 20,
+      "pct_of_total": 0.5999072793861865,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "GOOSEBERRY RESTAURANT",
+      "monthly": [
+        320000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Hime @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            320000.0
+          ],
+          "total": 320000.0
+        }
+      ],
+      "total": 320000.0,
+      "rank": 21,
+      "pct_of_total": 0.42112067925062907,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "ACALA BAR BISTRO",
+      "monthly": [
+        295000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            295000.0
+          ],
+          "total": 295000.0
+        }
+      ],
+      "total": 295000.0,
+      "rank": 22,
+      "pct_of_total": 0.3882206261841737,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "BARTOLO LABUAN SAIT",
+      "monthly": [
+        295000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            295000.0
+          ],
+          "total": 295000.0
+        }
+      ],
+      "total": 295000.0,
+      "rank": 23,
+      "pct_of_total": 0.3882206261841737,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "BON BON COFFEE EATRY",
+      "monthly": [
+        274774.77
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero @25Kg/Sack",
+          "category": "Bakery",
+          "monthly": [
+            274774.77
+          ],
+          "total": 274774.77
+        }
+      ],
+      "total": 274774.77,
+      "rank": 24,
+      "pct_of_total": 0.3616041805729231,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    },
+    {
+      "name": "MERUSAKA NUSA DUA",
+      "monthly": [
+        258000.0
+      ],
+      "products": [
+        {
+          "name": "RICH CREME WHIPING CREAM 800G POUCH",
+          "category": "Other",
+          "monthly": [
+            258000.0
+          ],
+          "total": 258000.0
+        }
+      ],
+      "total": 258000.0,
+      "rank": 25,
+      "pct_of_total": 0.33952854764581974,
+      "product_count": 1,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "January*",
+      "cls": "C"
+    }
+  ],
+  "products": [
+    {
+      "name": "Naturafrig Brazil Tenderloin import",
+      "category": "Other",
+      "total": 21374500.0,
+      "customer_count": 1
+    },
+    {
+      "name": "Tepung Double Zero @25Kg/Sack",
+      "category": "Bakery",
+      "total": 19301261.249996003,
+      "customer_count": 10
+    },
+    {
+      "name": "Tepung Hime @25Kg/Sack",
+      "category": "Bakery",
+      "total": 7118378.45999,
+      "customer_count": 6
+    },
+    {
+      "name": "Borello Topside",
+      "category": "Frozen Meat",
+      "total": 4734500.0,
+      "customer_count": 1
+    },
+    {
+      "name": "Isabi Smoked Salmon Slice 1Kg/Pack",
+      "category": "Frozen Sea Food",
+      "total": 3963964.07,
+      "customer_count": 1
+    },
+    {
+      "name": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)",
+      "category": "Frozen Meat",
+      "total": 3499200.0,
+      "customer_count": 1
+    },
+    {
+      "name": "DP Mozzarella 2.5Kg",
+      "category": "Dairy",
+      "total": 2860360.25,
+      "customer_count": 1
+    },
+    {
+      "name": "Premium Minced Beef (2.5kg/pack)",
+      "category": "Frozen Meat",
+      "total": 2500000.0,
+      "customer_count": 1
+    },
+    {
+      "name": "Amroon Tenderloin Whole",
+      "category": "Frozen Meat",
+      "total": 2061150.0,
+      "customer_count": 2
+    },
+    {
+      "name": "Premium Hash Brown 5x2Kg",
+      "category": "Frozen Fries",
+      "total": 1486486.5,
+      "customer_count": 1
+    },
+    {
+      "name": "Tepung Japanese Tempura 1kg/pack",
+      "category": "Flour Mip",
+      "total": 1308000.0,
+      "customer_count": 2
+    },
+    {
+      "name": "Armando Linguine 500 Gr/Pack",
+      "category": "Dry Goods",
+      "total": 1225225.2,
+      "customer_count": 1
+    },
+    {
+      "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
+      "category": "Beverage",
+      "total": 1092000.0,
+      "customer_count": 3
+    },
+    {
+      "name": "Pristine Classic Cooking Cream 1 Lt",
+      "category": "Dairy",
+      "total": 994594.589988,
+      "customer_count": 2
+    },
+    {
+      "name": "Pristine Classic Whip Topping 1 Lt",
+      "category": "Dairy",
+      "total": 540540.5,
+      "customer_count": 1
+    },
+    {
+      "name": "Emborg Pizza Topping 2.3 Kg",
+      "category": "Dairy",
+      "total": 455855.86,
+      "customer_count": 1
+    },
+    {
+      "name": "Armando Fettuccine 500 Gr/Pack",
+      "category": "Dry Goods",
+      "total": 306306.3,
+      "customer_count": 1
+    },
+    {
+      "name": "THE ALTERNATIVE Barista Oat Milk 1 Lt",
+      "category": "Beverage",
+      "total": 273000.0,
+      "customer_count": 1
+    },
+    {
+      "name": "RICH CREME WHIPING CREAM 800G POUCH",
+      "category": "Other",
+      "total": 258000.0,
+      "customer_count": 1
+    },
+    {
+      "name": "THE ALTERNATIVE Barista Soy Milk 1 Lt",
+      "category": "Beverage",
+      "total": 243000.0,
+      "customer_count": 1
+    },
+    {
+      "name": "Masterista Original Matcha 800Gr",
+      "category": "Beverage",
+      "total": 151810.81,
+      "customer_count": 1
+    },
+    {
+      "name": "Flavorista Matcha (1000Gr/Pack)",
+      "category": "Beverage",
+      "total": 86306.309999,
+      "customer_count": 1
+    },
+    {
+      "name": "Ice Shaken Pink Lava 1.000 Gr",
+      "category": "Beverage",
+      "total": 80779.279999,
+      "customer_count": 1
+    },
+    {
+      "name": "Flavorista Taro (1000Gr/Pack)",
+      "category": "Beverage",
+      "total": 72500.0,
+      "customer_count": 1
+    }
+  ],
+  "categories": [
+    {
+      "category": "Bakery",
+      "total": 26419639.709986
+    },
+    {
+      "category": "Other",
+      "total": 21632500.0
+    },
+    {
+      "category": "Frozen Meat",
+      "total": 12794850.0
+    },
+    {
+      "category": "Dairy",
+      "total": 4851351.199988
+    },
+    {
+      "category": "Frozen Sea Food",
+      "total": 3963964.07
+    },
+    {
+      "category": "Beverage",
+      "total": 1999396.3999980001
+    },
+    {
+      "category": "Dry Goods",
+      "total": 1531531.5
+    },
+    {
+      "category": "Frozen Fries",
+      "total": 1486486.5
+    },
+    {
+      "category": "Flour Mip",
+      "total": 1308000.0
+    }
+  ],
+  "abc": [
+    {
+      "cls": "A",
+      "accs": 7,
+      "rev": 58744718,
+      "pct": 77.30817379350154,
+      "strat": "Top tier — Protect & Grow"
+    },
+    {
+      "cls": "B",
+      "accs": 9,
+      "rev": 13242731,
+      "pct": 17.427462026814524,
+      "strat": "Middle — Upsell"
+    },
+    {
+      "cls": "C",
+      "accs": 10,
+      "rev": 4000270,
+      "pct": 5.264364179683943,
+      "strat": "Long tail — Review"
+    }
+  ],
+  "opportunities": [
+    {
+      "rank": 1,
+      "name": "BAMBU BALI ULUWATU",
+      "cls": "A",
+      "product_count": 2,
+      "total": 23874500
+    },
+    {
+      "rank": 2,
+      "name": "CONRAD HOTEL",
+      "cls": "A",
+      "product_count": 1,
+      "total": 9666667
+    },
+    {
+      "rank": 3,
+      "name": "RITZ CARLTON",
+      "cls": "A",
+      "product_count": 3,
+      "total": 6266032
+    },
+    {
+      "rank": 4,
+      "name": "INTERCONTINENTAL BALI RESORT",
+      "cls": "A",
+      "product_count": 3,
+      "total": 5582464
+    },
+    {
+      "rank": 5,
+      "name": "THE WESTIN RESORT NUSA DUA",
+      "cls": "A",
+      "product_count": 2,
+      "total": 5174876
+    }
+  ],
+  "top_grower": null,
+  "title": "Kuta Selatan Accounts",
+  "eyebrow": "Territory Briefing",
+  "sales_label": "Juni + Dewi",
+  "sales_targets": null,
+  "year": 2027,
+  "years": [
+    {
+      "label": "2026",
+      "href": "2026.html",
+      "on": false
+    },
+    {
+      "label": "2027",
+      "href": "index.html",
+      "on": true
+    }
+  ],
+  "views": [
+    {
+      "label": "Team",
+      "href": "index.html",
+      "on": true
+    },
+    {
+      "label": "Juni",
+      "href": "juni.html",
+      "on": false
+    },
+    {
+      "label": "Dewi",
+      "href": "dewi.html",
+      "on": false
+    }
+  ],
+  "extra_link": {
+    "label": "Balian & detail",
+    "href": "detail.html"
+  }
+}
