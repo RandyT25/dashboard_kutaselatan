@@ -1,4 +1,4 @@
-const CACHE = 'horeca-ks-v14';
+const CACHE = 'horeca-ks-v15';
 const ASSETS = [
   './',
   './index.html',
