@@ -275,6 +275,7 @@ tr:hover td{background:var(--hover-row)}
       </div>
       <div class="hdr-right">
         <a href="command-center.html" class="live-badge" style="text-decoration:none; background:rgba(88,166,255,0.25); color:#58a6ff; font-weight:700; border:1px solid rgba(88,166,255,0.4);">⚡ Sales Command Center</a>
+        <span id="year-switch" style="display:inline-flex;gap:6px"></span>
         <span class="live-badge"><span class="pulse"></span>Live Data</span>
         <span id="hdr-asof" class="hdr-asof" style="font-size:12px;color:var(--muted)">As of Jun 2026</span>
         <div class="theme-toggle" id="themeToggle">
@@ -322,7 +323,7 @@ tr:hover td{background:var(--hover-row)}
         <div class="kpi-lbl" id="kpi-vstarget-lbl">vs Target</div>
         <div class="kpi-val o" id="kpi-vs-target">—</div>
       </div>
-      <div class="kpi-sub">H1 <span style="color:var(--orange)">1.8M</span> · H2 <span style="color:var(--orange)">2.0M</span> · <span id="target-display">—</span></div>
+      <div class="kpi-sub"><span id="target-plan"></span> · <span id="target-display">—</span></div>
     </div>
     <div class="kpi y">
       <div>
@@ -358,7 +359,7 @@ tr:hover td{background:var(--hover-row)}
         <div class="kpi-val r" id="kpi-dorm-val">34</div>
       </div>
       <div>
-        <span class="badge-pill pill-down" id="kpi-dorm-badge">No order May/Jun</span>
+        <span class="badge-pill pill-down" id="kpi-dorm-badge">—</span>
       </div>
     </div>
   </div>
@@ -419,9 +420,9 @@ tr:hover td{background:var(--hover-row)}
       </div>
       <div class="sp-body">
         <div class="sp-metrics">
-          <div><div class="sp-ml">Avg Order Val</div><div class="sp-mv" style="color:var(--dewi)">5.64 Jt</div></div>
+          <div><div class="sp-ml">Avg Order Val</div><div class="sp-mv" style="color:var(--dewi)" data-aov>5.64 Jt</div></div>
           <div><div class="sp-ml">Top-3 Conc.</div><div class="sp-mv" id="monica-top3-val" style="color:var(--orange)">46.7%</div></div>
-          <div><div id="monica-mom-lbl" class="sp-ml">May vs Apr</div><div id="monica-mom-val" class="sp-mv" style="color:var(--green)">+35.6%</div></div>
+          <div><div id="monica-mom-lbl" class="sp-ml">vs previous month</div><div id="monica-mom-val" class="sp-mv" >—</div></div>
         </div>
         <div class="card-hd">Monthly (IDR Miliar)</div>
         <div class="ch" style="height:110px"><canvas id="cMonica"></canvas></div>
@@ -445,9 +446,9 @@ tr:hover td{background:var(--hover-row)}
       </div>
       <div class="sp-body">
         <div class="sp-metrics">
-          <div><div class="sp-ml">Avg Order Val</div><div class="sp-mv" style="color:var(--juni)">3.64 Jt</div></div>
+          <div><div class="sp-ml">Avg Order Val</div><div class="sp-mv" style="color:var(--juni)" data-aov>3.64 Jt</div></div>
           <div><div class="sp-ml">Top-3 Conc.</div><div class="sp-mv" id="juni-top3-val" style="color:var(--orange)">57.2%</div></div>
-          <div><div id="juni-mom-lbl" class="sp-ml">May vs Apr</div><div id="juni-mom-val" class="sp-mv" style="color:var(--green)">+52.3%</div></div>
+          <div><div id="juni-mom-lbl" class="sp-ml">vs previous month</div><div id="juni-mom-val" class="sp-mv" >—</div></div>
         </div>
         <div class="card-hd">Monthly (IDR Miliar)</div>
         <div class="ch" style="height:110px"><canvas id="cJuni"></canvas></div>
@@ -516,7 +517,10 @@ tr:hover td{background:var(--hover-row)}
   </div>
 </nav>
 
-<script src="data.js?v=8"></script>
+<script>
+(function(){var y=new URLSearchParams(location.search).get('y');
+document.write('<script src="'+(/^20\d\d$/.test(y)?'data-'+y+'.js':'data.js')+'?v=9"><\/script>');})();
+</script>
 <script>
 // ════════════════════════════════════════════
 // HELPERS
@@ -958,7 +962,7 @@ function switchTabCh(ch, tab, btn){
 // TARGET (H1=1.8B Jan–Jun, H2=2.0B Jul–Dec)
 // ════════════════════════════════════════════
 function _updateTargetUI(){
-  const fullIdx = D.months.length - 2;
+  const fullIdx = Math.max(0, D.months.length - 2);
   const prevIdx = fullIdx - 1;
   const fullMon = D.months[fullIdx];
   const fullFB  = D.monica_fb[fullIdx] + D.juni_fb[fullIdx];
@@ -1040,9 +1044,9 @@ initTarget();
 // ════════════════════════════════════════════
 function initDynamic(){
   const last    = D.months.length - 1;
-  const fullIdx = last - 1;
+  const fullIdx = Math.max(0, last - 1);
   const prevIdx = fullIdx - 1;
-  const period  = D.months[0] + ' – ' + D.months[last] + ' 2026';
+  const period  = D.months[0] + ' – ' + D.months[last] + ' ' + D.year;
   const ytdFB   = D.monica_fb.reduce((a,b)=>a+b,0) + D.juni_fb.reduce((a,b)=>a+b,0);
   const mYtd    = D.monica_fb.reduce((a,b)=>a+b,0);
   const jYtd    = D.juni_fb.reduce((a,b)=>a+b,0);
@@ -1050,7 +1054,12 @@ function initDynamic(){
   function pct(a,b){return b>0?((a/b-1)*100).toFixed(1):'0.0';}
   // Header
   set('hdr-period','Salesperson: Dewi & Juni  |  '+period);
-  set('hdr-asof','As of '+D.months[last]+' 2026');
+  set('hdr-asof','As of '+D.months[last]+' '+D.year);
+  // average order value was typed in by hand from 2026 figures
+  if(D.year!==2026) document.querySelectorAll('[data-aov]').forEach(el=>el.textContent='—');
+  const plan=v=>(v/1e9).toFixed(1)+'M';
+  set('target-plan',D.target_h1===D.target_h2?'Target '+plan(D.target_h1):'H1 '+plan(D.target_h1)+' · H2 '+plan(D.target_h2));
+  document.getElementById('year-switch').innerHTML=(D.years||[]).map(y=>'<a class="live-badge" style="text-decoration:none;'+(y===D.year?'font-weight:700;border:1px solid currentColor':'opacity:.55')+'" href="?y='+y+'">'+y+'</a>').join('');
   // KPI strip
   set('kpi-ytd-val',idr(ytdFB));
   set('kpi-ytd-sub',period+' · F&B only');

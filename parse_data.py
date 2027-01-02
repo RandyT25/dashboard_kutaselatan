@@ -24,16 +24,29 @@ else:
     candidates = glob.glob("*.xlsx")
     if not candidates:
         sys.exit("No .xlsx file found in current directory.")
-    import re as _re
+    import re as _re, subprocess
     _MON = {'jan':1,'feb':2,'mar':3,'apr':4,'may':5,'mei':5,'jun':6,
             'jul':7,'aug':8,'agu':8,'agt':8,'sep':9,'oct':10,'okt':10,
             'nov':11,'nop':11,'dec':12,'des':12}
+    def _year(p):
+        m = _re.search(r'20\d\d', Path(p).name)
+        return int(m.group()) if m else 0
     def _xlsx_key(p):
         m = _re.search(r'jan-(\w{3})', Path(p).name.lower())
         return _MON.get(m.group(1), 0) if m else 0
-    XLSX = Path(max(candidates, key=_xlsx_key))
+    by_year = {y: max((c for c in candidates if _year(c) == y), key=_xlsx_key)
+               for y in {_year(c) for c in candidates}}
+    newest = max(by_year)
+    # older years go to data-<year>.js, the newest stays data.js
+    for y, f in by_year.items():
+        if y != newest:
+            subprocess.run([sys.executable, __file__, f, f"data-{y}.js", ",".join(map(str, sorted(by_year)))], check=True)
+    XLSX = Path(by_year[newest])
+    YEARS = sorted(by_year)
 
-OUT = Path("data.js")
+OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("data.js")
+if len(sys.argv) > 3:
+    YEARS = [int(y) for y in sys.argv[3].split(",")]
 print(f"Reading: {XLSX}")
 
 MONTH_NAMES = {1:'Jan',2:'Feb',3:'Mar',4:'Apr',5:'May',6:'Jun',
@@ -443,8 +456,10 @@ consistent.sort(key=lambda x: -x['rev'])
 aov_drops.sort(key=lambda x: -x['drop'])
 
 # ── Target ─────────────────────────────────────────────────────────────────────
-TARGET_H1 = 1_800_000_000
-TARGET_H2 = 2_000_000_000
+YEAR = latest_y or today.year
+# (H1, H2) team target. 2027: Juni + Dewi Kristiani, Food+Bev+Bakery, January in DATA PENCAPAIAN 2027.
+# ponytail: one figure for all of 2027, update when later months get their own target
+TARGET_H1, TARGET_H2 = {2027: (1_696_584_449, 1_696_584_449)}.get(YEAR, (1_800_000_000, 2_000_000_000))
 
 # ── Assemble D ─────────────────────────────────────────────────────────────────
 D = {
@@ -455,6 +470,8 @@ D = {
     'dewi_bal':    month_series(dewi_bal),
     'monica_bal':  month_series(dewi_bal), # backwards compat
     'juni_bal':    month_series(juni_bal),
+    'year':        YEAR,
+    'years':       globals().get('YEARS', [YEAR]),
     'target_h1':   TARGET_H1,
     'target_h2':   TARGET_H2,
     'partial_day': partial_day,
