@@ -11,7 +11,7 @@ const D = {
     "Sep",
     "Oct",
     "Nov",
-    "Dec*"
+    "Dec"
   ],
   "dewi_fb": [
     784151895,
@@ -99,8 +99,8 @@ const D = {
   ],
   "target_h1": 1800000000,
   "target_h2": 2000000000,
-  "partial_day": 31,
-  "days_in_month": 31,
+  "partial_day": null,
+  "days_in_month": null,
   "top10": [
     {
       "n": "PARADISUS BY MELIA NUSA DUA",
@@ -6541,590 +6541,639 @@ const D = {
   ],
   "grow_d": [
     {
-      "n": "NOVOTEL TANJUNG BENOA",
+      "n": "ANJA JIMBARAN",
       "cls": "C",
       "g": 999.0,
-      "lat": 353739,
+      "lat": 315000,
       "new": true
     },
     {
-      "n": "BASILICO",
+      "n": "THE SAKALA RESORT",
+      "cls": "B",
+      "g": 999.0,
+      "lat": 2747748,
+      "new": true
+    },
+    {
+      "n": "AYANA RESORT AND SPA",
       "cls": "C",
-      "g": 840.4,
-      "lat": 3896420,
-      "new": false
+      "g": 999.0,
+      "lat": 1411000,
+      "new": true
     },
     {
-      "n": "THE WESTIN RESORT NUSA DUA",
-      "cls": "A",
-      "g": 148.0,
-      "lat": 61465225,
-      "new": false
-    },
-    {
-      "n": "VOUK HOTEL",
+      "n": "INFINITY8 BALI HOTEL",
       "cls": "C",
-      "g": 112.9,
-      "lat": 2987550,
+      "g": 999.0,
+      "lat": 693694,
+      "new": true
+    },
+    {
+      "n": "NOVOTEL NUSA DUA",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 551595,
+      "new": true
+    },
+    {
+      "n": "ULU SEGARA LUXURY SUITES & VILLAS",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 495496,
+      "new": true
+    },
+    {
+      "n": "SOL BY MELIA BENOA",
+      "cls": "C",
+      "g": 640.5,
+      "lat": 2034649,
       "new": false
     },
     {
-      "n": "SADARA BOUTIQUE BEACH RESORT",
-      "cls": "B",
-      "g": 98.5,
-      "lat": 3661892,
-      "new": false
-    },
-    {
-      "n": "HILTON GARDEN IN TANJUNG BENOA",
-      "cls": "B",
-      "g": 42.2,
-      "lat": 6072072,
-      "new": false
-    },
-    {
-      "n": "BULGARI",
-      "cls": "A",
-      "g": 30.9,
-      "lat": 2088045,
-      "new": false
-    },
-    {
-      "n": "COURTYARD MARRIOT HOTEL",
-      "cls": "B",
-      "g": 22.8,
-      "lat": 6270270,
+      "n": "KIARA BEACHFRONT",
+      "cls": "C",
+      "g": 406.7,
+      "lat": 5496081,
       "new": false
     }
   ],
   "grow_m": [
     {
-      "n": "NOVOTEL TANJUNG BENOA",
+      "n": "ANJA JIMBARAN",
       "cls": "C",
       "g": 999.0,
-      "lat": 353739,
+      "lat": 315000,
       "new": true
     },
     {
-      "n": "BASILICO",
+      "n": "THE SAKALA RESORT",
+      "cls": "B",
+      "g": 999.0,
+      "lat": 2747748,
+      "new": true
+    },
+    {
+      "n": "AYANA RESORT AND SPA",
       "cls": "C",
-      "g": 840.4,
-      "lat": 3896420,
-      "new": false
+      "g": 999.0,
+      "lat": 1411000,
+      "new": true
     },
     {
-      "n": "THE WESTIN RESORT NUSA DUA",
-      "cls": "A",
-      "g": 148.0,
-      "lat": 61465225,
-      "new": false
-    },
-    {
-      "n": "VOUK HOTEL",
+      "n": "INFINITY8 BALI HOTEL",
       "cls": "C",
-      "g": 112.9,
-      "lat": 2987550,
+      "g": 999.0,
+      "lat": 693694,
+      "new": true
+    },
+    {
+      "n": "NOVOTEL NUSA DUA",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 551595,
+      "new": true
+    },
+    {
+      "n": "ULU SEGARA LUXURY SUITES & VILLAS",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 495496,
+      "new": true
+    },
+    {
+      "n": "SOL BY MELIA BENOA",
+      "cls": "C",
+      "g": 640.5,
+      "lat": 2034649,
       "new": false
     },
     {
-      "n": "SADARA BOUTIQUE BEACH RESORT",
-      "cls": "B",
-      "g": 98.5,
-      "lat": 3661892,
-      "new": false
-    },
-    {
-      "n": "HILTON GARDEN IN TANJUNG BENOA",
-      "cls": "B",
-      "g": 42.2,
-      "lat": 6072072,
-      "new": false
-    },
-    {
-      "n": "BULGARI",
-      "cls": "A",
-      "g": 30.9,
-      "lat": 2088045,
-      "new": false
-    },
-    {
-      "n": "COURTYARD MARRIOT HOTEL",
-      "cls": "B",
-      "g": 22.8,
-      "lat": 6270270,
+      "n": "KIARA BEACHFRONT",
+      "cls": "C",
+      "g": 406.7,
+      "lat": 5496081,
       "new": false
     }
   ],
   "grow_j": [
     {
-      "n": "DELICATESSEN",
+      "n": "MAGUS WARUNG MELASTI",
       "cls": "C",
       "g": 999.0,
-      "lat": 690000,
+      "lat": 329000,
       "new": true
     },
     {
-      "n": "PIZZA MAFIA JIMBARAN",
+      "n": "NUSA DUA PIZZA",
       "cls": "C",
       "g": 999.0,
-      "lat": 887342,
+      "lat": 3181739,
       "new": true
     },
     {
-      "n": "AYU BAKERY",
+      "n": "SEVIGNE COOKIES & COFFEE",
       "cls": "C",
       "g": 999.0,
-      "lat": 291892,
+      "lat": 855000,
       "new": true
     },
     {
-      "n": "AMBERMOON NUSA DUA",
+      "n": "WHITE ORCHID NUSA DUA",
       "cls": "C",
       "g": 999.0,
-      "lat": 1225586,
+      "lat": 1129500,
       "new": true
     },
     {
-      "n": "PIE SISY",
+      "n": "ACALA BAR BISTRO",
       "cls": "C",
       "g": 999.0,
-      "lat": 692793,
+      "lat": 295000,
       "new": true
     },
     {
-      "n": "PT. FOODS BEVERAGES INDONESIA",
+      "n": "EL MERKAT RESTO",
       "cls": "C",
       "g": 999.0,
-      "lat": 1488688,
+      "lat": 329730,
       "new": true
     },
     {
-      "n": "BGS CENTRAL",
+      "n": "KEBAB FALAFEL",
       "cls": "C",
       "g": 999.0,
-      "lat": 990991,
+      "lat": 441441,
       "new": true
     },
     {
-      "n": "COFFEE GOGO JIMBARAN",
+      "n": "GOOSEBERRY RESTAURANT",
       "cls": "C",
       "g": 999.0,
-      "lat": 375903,
+      "lat": 640000,
       "new": true
     }
   ],
   "bal_grow_d": [
     {
-      "n": "SUNRISE AVENTUS HOTEL NUSA DUA",
+      "n": "AYVRTHA BOUTIQUE NATURE",
       "cls": "C",
-      "g": 54.0,
-      "lat": 1210811,
+      "g": 999.0,
+      "lat": 1459460,
+      "new": true
+    },
+    {
+      "n": "PT KAYU MAMA BALI",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 551351,
+      "new": true
+    },
+    {
+      "n": "CONRAD HOTEL",
+      "cls": "A",
+      "g": 999.0,
+      "lat": 41187389,
+      "new": true
+    },
+    {
+      "n": "KARV JIMBARAN",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 1783784,
+      "new": true
+    },
+    {
+      "n": "SOLVYN CITY",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 2908108,
+      "new": true
+    },
+    {
+      "n": "THE EDGE BALI",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 18351352,
+      "new": true
+    },
+    {
+      "n": "VOUK HOTEL",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 5791892,
+      "new": true
+    },
+    {
+      "n": "BULGARI",
+      "cls": "A",
+      "g": 420.8,
+      "lat": 173425589,
       "new": false
     }
   ],
   "bal_grow_m": [
     {
-      "n": "SUNRISE AVENTUS HOTEL NUSA DUA",
+      "n": "AYVRTHA BOUTIQUE NATURE",
       "cls": "C",
-      "g": 54.0,
-      "lat": 1210811,
+      "g": 999.0,
+      "lat": 1459460,
+      "new": true
+    },
+    {
+      "n": "PT KAYU MAMA BALI",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 551351,
+      "new": true
+    },
+    {
+      "n": "CONRAD HOTEL",
+      "cls": "A",
+      "g": 999.0,
+      "lat": 41187389,
+      "new": true
+    },
+    {
+      "n": "KARV JIMBARAN",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 1783784,
+      "new": true
+    },
+    {
+      "n": "SOLVYN CITY",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 2908108,
+      "new": true
+    },
+    {
+      "n": "THE EDGE BALI",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 18351352,
+      "new": true
+    },
+    {
+      "n": "VOUK HOTEL",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 5791892,
+      "new": true
+    },
+    {
+      "n": "BULGARI",
+      "cls": "A",
+      "g": 420.8,
+      "lat": 173425589,
       "new": false
     }
   ],
   "bal_grow_j": [
     {
-      "n": "ARTISAN BINGIN",
+      "n": "TEBA CAFE",
       "cls": "C",
       "g": 999.0,
-      "lat": 3267568,
+      "lat": 1081081,
       "new": true
     },
     {
-      "n": "LING LING'S ULUWATU",
+      "n": "BB52 CENTRAL",
       "cls": "C",
       "g": 999.0,
-      "lat": 2097297,
+      "lat": 908649,
       "new": true
     },
     {
-      "n": "THE COOP",
+      "n": "SEA BREEZE BY TEBA CAFE",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 551351,
+      "new": true
+    },
+    {
+      "n": "TAVERN DE BALI SPORT BAR",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 910811,
+      "new": true
+    },
+    {
+      "n": "KANU COFFEE GELATO",
       "cls": "C",
       "g": 999.0,
       "lat": 1310811,
       "new": true
     },
     {
-      "n": "ULU CLIFF HOUSE",
-      "cls": "A",
-      "g": 284.3,
-      "lat": 17322522,
-      "new": false
-    },
-    {
-      "n": "BB52 UNGASAN",
+      "n": "NECTAR COFFEE & VIENNOISERIE",
       "cls": "C",
-      "g": 155.9,
-      "lat": 2151622,
-      "new": false
+      "g": 999.0,
+      "lat": 1308108,
+      "new": true
     },
     {
-      "n": "CASHEW TREE RESTAURANT",
+      "n": "PAPI SAPI ULUWATU",
+      "cls": "C",
+      "g": 999.0,
+      "lat": 16684325,
+      "new": true
+    },
+    {
+      "n": "PT ULU ARTISAN EATS",
       "cls": "B",
-      "g": 67.2,
-      "lat": 25830812,
-      "new": false
+      "g": 999.0,
+      "lat": 5817838,
+      "new": true
     }
   ],
   "dec_d": [
     {
-      "n": "BALI NUSA DUA CONVENTION CENTER",
-      "cls": "B",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "Allana Tenderloin Whole"
-    },
-    {
-      "n": "THE SAKALA RESORT",
-      "cls": "B",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (330 ml x 12)"
-    },
-    {
-      "n": "GLAMP NUSA BALI",
-      "cls": "B",
+      "n": "FOUR SEASON RESORT BALI",
+      "cls": "A",
       "d": -100.0,
       "act": "URGENT",
       "top_p": "BALIAN Glass Still (750 ml x 12)"
     },
     {
-      "n": "ABI BALI VILLA JIMBARAN",
+      "n": "NAGARA BOUTIQUE HOTEL AND COWORKING",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
-      "top_p": "Emborg Pizza Topping 2.3 Kg"
+      "top_p": "Tepung Double Zero @25Kg/Sack"
     },
     {
-      "n": "INFINITY8 BALI HOTEL",
+      "n": "THE EDGE BALI",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
-      "top_p": "Masterista Syrup Vanilla Tradition 850ml"
+      "top_p": "Masterista Original Matcha 800Gr"
     },
     {
-      "n": "ULU SEGARA LUXURY SUITES & VILLAS",
-      "cls": "C",
-      "d": -100.0,
+      "n": "THE WESTIN RESORT NUSA DUA",
+      "cls": "A",
+      "d": -56.7,
       "act": "URGENT",
-      "top_p": "Crr Rock'n Hash Brown Triangular 10Kg/Ctn"
+      "top_p": "BALIAN Glass Still (750 ml x 6)"
     },
     {
-      "n": "THE BALANGAN HOTEL",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "Crr Rock'n Hash Brown Triangular 10Kg/Ctn"
-    },
-    {
-      "n": "GRAND HYATT NUSA DUA",
+      "n": "COURTYARD MARRIOT HOTEL",
       "cls": "B",
-      "d": -71.2,
+      "d": -54.2,
       "act": "URGENT",
-      "top_p": "Tepung 00 Fusion @25Kg"
+      "top_p": "Borello Rump"
+    },
+    {
+      "n": "SADARA BOUTIQUE BEACH RESORT",
+      "cls": "B",
+      "d": -50.3,
+      "act": "URGENT",
+      "top_p": "BALIAN Glass Still (330 ml x 20)"
+    },
+    {
+      "n": "INTERCONTINENTAL BALI RESORT",
+      "cls": "A",
+      "d": -37.8,
+      "act": "URGENT",
+      "top_p": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)"
+    },
+    {
+      "n": "RADISSON BLU BALI ULUWATU",
+      "cls": "C",
+      "d": -33.3,
+      "act": "URGENT",
+      "top_p": "BALIAN Glass Still (750 ml x 12)"
     }
   ],
   "dec_m": [
     {
-      "n": "BALI NUSA DUA CONVENTION CENTER",
-      "cls": "B",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "Allana Tenderloin Whole"
-    },
-    {
-      "n": "THE SAKALA RESORT",
-      "cls": "B",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (330 ml x 12)"
-    },
-    {
-      "n": "GLAMP NUSA BALI",
-      "cls": "B",
+      "n": "FOUR SEASON RESORT BALI",
+      "cls": "A",
       "d": -100.0,
       "act": "URGENT",
       "top_p": "BALIAN Glass Still (750 ml x 12)"
     },
     {
-      "n": "ABI BALI VILLA JIMBARAN",
+      "n": "NAGARA BOUTIQUE HOTEL AND COWORKING",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
-      "top_p": "Emborg Pizza Topping 2.3 Kg"
+      "top_p": "Tepung Double Zero @25Kg/Sack"
     },
     {
-      "n": "INFINITY8 BALI HOTEL",
+      "n": "THE EDGE BALI",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
-      "top_p": "Masterista Syrup Vanilla Tradition 850ml"
+      "top_p": "Masterista Original Matcha 800Gr"
     },
     {
-      "n": "ULU SEGARA LUXURY SUITES & VILLAS",
-      "cls": "C",
-      "d": -100.0,
+      "n": "THE WESTIN RESORT NUSA DUA",
+      "cls": "A",
+      "d": -56.7,
       "act": "URGENT",
-      "top_p": "Crr Rock'n Hash Brown Triangular 10Kg/Ctn"
+      "top_p": "BALIAN Glass Still (750 ml x 6)"
     },
     {
-      "n": "THE BALANGAN HOTEL",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "Crr Rock'n Hash Brown Triangular 10Kg/Ctn"
-    },
-    {
-      "n": "GRAND HYATT NUSA DUA",
+      "n": "COURTYARD MARRIOT HOTEL",
       "cls": "B",
-      "d": -71.2,
+      "d": -54.2,
       "act": "URGENT",
-      "top_p": "Tepung 00 Fusion @25Kg"
+      "top_p": "Borello Rump"
+    },
+    {
+      "n": "SADARA BOUTIQUE BEACH RESORT",
+      "cls": "B",
+      "d": -50.3,
+      "act": "URGENT",
+      "top_p": "BALIAN Glass Still (330 ml x 20)"
+    },
+    {
+      "n": "INTERCONTINENTAL BALI RESORT",
+      "cls": "A",
+      "d": -37.8,
+      "act": "URGENT",
+      "top_p": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)"
+    },
+    {
+      "n": "RADISSON BLU BALI ULUWATU",
+      "cls": "C",
+      "d": -33.3,
+      "act": "URGENT",
+      "top_p": "BALIAN Glass Still (750 ml x 12)"
     }
   ],
   "dec_j": [
     {
-      "n": "MADE BAKERY",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "Tepung Beruang Emas @25Kg/Sack"
-    },
-    {
-      "n": "NUSA DUA PIZZA",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "Premium Minced Beef (2.5kg/pack)"
-    },
-    {
-      "n": "ROLLING FORK ULUWATU",
+      "n": "NECTAR COFFEE & VIENNOISERIE",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
       "top_p": "Tepung Double Zero @25Kg/Sack"
     },
     {
-      "n": "SEVIGNE COOKIES & COFFEE",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "Tepung Ninja @25Kg/Sack"
-    },
-    {
-      "n": "ACALA BAR BISTRO",
+      "n": "TANAH BAKERY AND GRILL",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
       "top_p": "Tepung Double Zero @25Kg/Sack"
     },
     {
-      "n": "PETRA BINGIN",
-      "cls": "A",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
-    },
-    {
-      "n": "NUSA DUA BEACH GRILL",
+      "n": "PIZZERIA ITALIA LABUAN SAIT",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
-      "top_p": "EMBORG Perfect Pasta 1L"
+      "top_p": "Bergold Mozzarella Block"
     },
     {
-      "n": "WIZZMIE JIMBARAN",
+      "n": "IMADJI SUNSHINE",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
-      "top_p": "RICH CREME WHIPING CREAM 800G POUCH (WIZZMIE)"
+      "top_p": "RICH CRÈME ND 08 1000G POUCH"
+    },
+    {
+      "n": "SIKI RESTAURANT",
+      "cls": "C",
+      "d": -100.0,
+      "act": "URGENT",
+      "top_p": "Tepung Hime @25Kg/Sack"
+    },
+    {
+      "n": "PT. FOODS BEVERAGES INDONESIA",
+      "cls": "C",
+      "d": -100.0,
+      "act": "URGENT",
+      "top_p": "Emborg Cream Cheese 1.5Kg"
+    },
+    {
+      "n": "BENDEGA RESTAURANT JIMBARAN",
+      "cls": "C",
+      "d": -100.0,
+      "act": "URGENT",
+      "top_p": "Masterista Japanese Koicha Powder 500 Gr"
+    },
+    {
+      "n": "COFFEE GOGO JIMBARAN",
+      "cls": "C",
+      "d": -100.0,
+      "act": "URGENT",
+      "top_p": "Masterista Ice Shaken Lychee Tea 1000Gr"
     }
   ],
   "bal_dec_d": [
     {
-      "n": "AYVRTHA BOUTIQUE NATURE",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (330 ml x 20)"
-    },
-    {
-      "n": "PT KAYU MAMA BALI",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (330 ml x 12)"
-    },
-    {
-      "n": "BULGARI",
-      "cls": "A",
-      "d": -76.9,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (330 ml x 20)"
-    },
-    {
       "n": "GLAMP NUSA BALI",
       "cls": "B",
-      "d": -62.7,
+      "d": -22.4,
       "act": "URGENT",
       "top_p": "BALIAN Glass Still (750 ml x 12)"
     },
     {
-      "n": "HILTON HOTEL",
-      "cls": "A",
-      "d": -62.2,
-      "act": "URGENT",
-      "top_p": "Bergold Shredded Pizza Topping Mozzarella"
-    },
-    {
-      "n": "LA JOYA BALANGAN",
+      "n": "SUNRISE AVENTUS HOTEL NUSA DUA",
       "cls": "C",
-      "d": -60.7,
+      "d": -16.5,
       "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
+      "top_p": "BALIAN Glass Still (330 ml x 20)"
     },
     {
-      "n": "FOUR SEASON RESORT BALI",
+      "n": "UMANA BALI HOTEL RESORT",
       "cls": "A",
-      "d": -51.7,
+      "d": -8.6,
       "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
-    },
-    {
-      "n": "RADISSON BLU BALI ULUWATU",
-      "cls": "C",
-      "d": -51.7,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
+      "top_p": "KIMBARA Oyster Blade MB 6-7"
     }
   ],
   "bal_dec_m": [
     {
-      "n": "AYVRTHA BOUTIQUE NATURE",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (330 ml x 20)"
-    },
-    {
-      "n": "PT KAYU MAMA BALI",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (330 ml x 12)"
-    },
-    {
-      "n": "BULGARI",
-      "cls": "A",
-      "d": -76.9,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (330 ml x 20)"
-    },
-    {
       "n": "GLAMP NUSA BALI",
       "cls": "B",
-      "d": -62.7,
+      "d": -22.4,
       "act": "URGENT",
       "top_p": "BALIAN Glass Still (750 ml x 12)"
     },
     {
-      "n": "HILTON HOTEL",
-      "cls": "A",
-      "d": -62.2,
-      "act": "URGENT",
-      "top_p": "Bergold Shredded Pizza Topping Mozzarella"
-    },
-    {
-      "n": "LA JOYA BALANGAN",
+      "n": "SUNRISE AVENTUS HOTEL NUSA DUA",
       "cls": "C",
-      "d": -60.7,
+      "d": -16.5,
       "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
+      "top_p": "BALIAN Glass Still (330 ml x 20)"
     },
     {
-      "n": "FOUR SEASON RESORT BALI",
+      "n": "UMANA BALI HOTEL RESORT",
       "cls": "A",
-      "d": -51.7,
+      "d": -8.6,
       "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
-    },
-    {
-      "n": "RADISSON BLU BALI ULUWATU",
-      "cls": "C",
-      "d": -51.7,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
+      "top_p": "KIMBARA Oyster Blade MB 6-7"
     }
   ],
   "bal_dec_j": [
     {
       "n": "PETRA BINGIN",
       "cls": "A",
-      "d": -101.2,
+      "d": -9519.1,
       "act": "URGENT",
       "top_p": "BALIAN Glass Still (750 ml x 12)"
     },
     {
-      "n": "TEBA CAFE",
-      "cls": "C",
-      "d": -100.0,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Sparkling (750 ml x 6)"
-    },
-    {
-      "n": "TAVERN DE BALI SPORT BAR",
+      "n": "BB52 UNGASAN",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
       "top_p": "BALIAN Glass Still (330 ml x 20)"
     },
     {
-      "n": "CV PESONA TROPIS SENTOSA",
+      "n": "LOVISA SOCIAL CAFE",
       "cls": "C",
       "d": -100.0,
       "act": "URGENT",
-      "top_p": "BALIAN Glass Sparkling (750 ml x 12)"
+      "top_p": "BALIAN Glass Still (330 ml x 12)"
     },
     {
-      "n": "THE BENCH BREWERY ULUWATU",
-      "cls": "B",
-      "d": -47.9,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
-    },
-    {
-      "n": "KLIVE BEACH CLUB",
-      "cls": "B",
-      "d": -47.8,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
-    },
-    {
-      "n": "PT MEXI ULU BALI",
-      "cls": "B",
-      "d": -42.8,
-      "act": "URGENT",
-      "top_p": "BALIAN Glass Still (750 ml x 12)"
-    },
-    {
-      "n": "KYND ULUWATU",
+      "n": "LING LING'S ULUWATU",
       "cls": "C",
-      "d": -34.0,
+      "d": -100.0,
+      "act": "URGENT",
+      "top_p": "BALIAN Glass Still (750 ml x 12)"
+    },
+    {
+      "n": "THE COOP",
+      "cls": "C",
+      "d": -100.0,
+      "act": "URGENT",
+      "top_p": "BALIAN Glass Sparkling (330 ml x 20)"
+    },
+    {
+      "n": "LOSTERIA JIMBARAN",
+      "cls": "B",
+      "d": -40.7,
+      "act": "URGENT",
+      "top_p": "Tepung Double Zero @25Kg/Sack"
+    },
+    {
+      "n": "LOSTERIA LABUAN SAIT",
+      "cls": "A",
+      "d": -26.1,
       "act": "URGENT",
       "top_p": "BALIAN Glass Still (330 ml x 20)"
+    },
+    {
+      "n": "CASHEW TREE RESTAURANT",
+      "cls": "B",
+      "d": -25.6,
+      "act": "URGENT",
+      "top_p": "BALIAN Glass Still (750 ml x 12)"
     }
   ],
   "dorm_d": [
     {
+      "n": "BALI NUSA DUA CONVENTION CENTER",
+      "cls": "B",
+      "last": "Oct",
+      "ytd": 87295644,
+      "top_p": "Allana Tenderloin Whole"
+    },
+    {
       "n": "PLAGOO HOLIDAY HOTEL",
       "cls": "B",
       "last": "May",
@@ -7146,6 +7195,13 @@ const D = {
       "top_p": "Levoni Parma Ham Boneless 14 months approx. 7 kg"
     },
     {
+      "n": "GLAMP NUSA BALI",
+      "cls": "B",
+      "last": "Oct",
+      "ytd": 21140311,
+      "top_p": "BALIAN Glass Still (750 ml x 12)"
+    },
+    {
       "n": "HOTEL SANTIKA SILIGITA NUSADUA",
       "cls": "C",
       "last": "Sep",
@@ -7160,11 +7216,25 @@ const D = {
       "top_p": "Artisan Pure Matcha (500Gr/Pack)"
     },
     {
+      "n": "ABI BALI VILLA JIMBARAN",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 3917629,
+      "top_p": "Emborg Pizza Topping 2.3 Kg"
+    },
+    {
       "n": "ARMATERRA HOTEL",
       "cls": "C",
       "last": "Feb",
       "ytd": 2905000,
       "top_p": "MAMAS BELLY RIND ON SB OUT (SKIN ON) 3-5KG/PACK"
+    },
+    {
+      "n": "THE BALANGAN HOTEL",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 2495496,
+      "top_p": "Crr Rock'n Hash Brown Triangular 10Kg/Ctn"
     },
     {
       "n": "SIX SENSE ULUWATU",
@@ -7200,17 +7270,17 @@ const D = {
       "last": "May",
       "ytd": 295000,
       "top_p": "Tepung Double Zero @25Kg/Sack"
-    },
-    {
-      "n": "9 CLOUD UNGASAN / CLOUD NINE UNGASAN",
-      "cls": "C",
-      "last": "Aug",
-      "ytd": 272973,
-      "top_p": "BALIAN Glass Sparkling (330 ml x 12)"
     }
   ],
   "dorm_m": [
     {
+      "n": "BALI NUSA DUA CONVENTION CENTER",
+      "cls": "B",
+      "last": "Oct",
+      "ytd": 87295644,
+      "top_p": "Allana Tenderloin Whole"
+    },
+    {
       "n": "PLAGOO HOLIDAY HOTEL",
       "cls": "B",
       "last": "May",
@@ -7232,6 +7302,13 @@ const D = {
       "top_p": "Levoni Parma Ham Boneless 14 months approx. 7 kg"
     },
     {
+      "n": "GLAMP NUSA BALI",
+      "cls": "B",
+      "last": "Oct",
+      "ytd": 21140311,
+      "top_p": "BALIAN Glass Still (750 ml x 12)"
+    },
+    {
       "n": "HOTEL SANTIKA SILIGITA NUSADUA",
       "cls": "C",
       "last": "Sep",
@@ -7246,11 +7323,25 @@ const D = {
       "top_p": "Artisan Pure Matcha (500Gr/Pack)"
     },
     {
+      "n": "ABI BALI VILLA JIMBARAN",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 3917629,
+      "top_p": "Emborg Pizza Topping 2.3 Kg"
+    },
+    {
       "n": "ARMATERRA HOTEL",
       "cls": "C",
       "last": "Feb",
       "ytd": 2905000,
       "top_p": "MAMAS BELLY RIND ON SB OUT (SKIN ON) 3-5KG/PACK"
+    },
+    {
+      "n": "THE BALANGAN HOTEL",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 2495496,
+      "top_p": "Crr Rock'n Hash Brown Triangular 10Kg/Ctn"
     },
     {
       "n": "SIX SENSE ULUWATU",
@@ -7286,13 +7377,6 @@ const D = {
       "last": "May",
       "ytd": 295000,
       "top_p": "Tepung Double Zero @25Kg/Sack"
-    },
-    {
-      "n": "9 CLOUD UNGASAN / CLOUD NINE UNGASAN",
-      "cls": "C",
-      "last": "Aug",
-      "ytd": 272973,
-      "top_p": "BALIAN Glass Sparkling (330 ml x 12)"
     }
   ],
   "dorm_j": [
@@ -7325,11 +7409,32 @@ const D = {
       "top_p": "Mcphee Tenderloin Import"
     },
     {
+      "n": "PETRA BINGIN",
+      "cls": "A",
+      "last": "Oct",
+      "ytd": 9753400,
+      "top_p": "BALIAN Glass Still (750 ml x 12)"
+    },
+    {
       "n": "JWB PIZZA",
       "cls": "C",
       "last": "May",
       "ytd": 9561252,
       "top_p": "Bergold Mozzarella Block"
+    },
+    {
+      "n": "ROLLING FORK ULUWATU",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 7526847,
+      "top_p": "Tepung Double Zero @25Kg/Sack"
+    },
+    {
+      "n": "MADE BAKERY",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 6905405,
+      "top_p": "Tepung Beruang Emas @25Kg/Sack"
     },
     {
       "n": "BALKAN SHAWARMA UNGASAN",
@@ -7346,6 +7451,27 @@ const D = {
       "top_p": "Pickled Gherkins (2kg/pack)"
     },
     {
+      "n": "MARCELINO WAURAN (MW ORGANIZER)",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 4786486,
+      "top_p": "Cap Tikus Original 320ml"
+    },
+    {
+      "n": "GELATO FACTORY ULUWATU",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 2969369,
+      "top_p": "Artisan Pure Matcha (500Gr/Pack)"
+    },
+    {
+      "n": "WIZZMIE JIMBARAN",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 2917189,
+      "top_p": "RICH CREME WHIPING CREAM 800G POUCH (WIZZMIE)"
+    },
+    {
       "n": "MASON ULUWATU",
       "cls": "B",
       "last": "Sep",
@@ -7358,48 +7484,6 @@ const D = {
       "last": "Jun",
       "ytd": 2524685,
       "top_p": "Emborg Pizza Topping 2.3 Kg"
-    },
-    {
-      "n": "BINTANG CARNIVAL",
-      "cls": "C",
-      "last": "Jul",
-      "ytd": 2378378,
-      "top_p": "Masterista Syrup Natural Mint 850 Ml"
-    },
-    {
-      "n": "IGLOOS BAKERY JIMBARAN",
-      "cls": "C",
-      "last": "Apr",
-      "ytd": 2261802,
-      "top_p": "Canary Lactic Butter Sheet 10Kg/Ctn"
-    },
-    {
-      "n": "GORGONZOLA RESTAURANT",
-      "cls": "C",
-      "last": "Aug",
-      "ytd": 2140000,
-      "top_p": "Tepung Hime @25Kg/Sack"
-    },
-    {
-      "n": "MIE LEE",
-      "cls": "C",
-      "last": "Jul",
-      "ytd": 2117117,
-      "top_p": "Tepung Tali Emas SP 022 @25kg/sack"
-    },
-    {
-      "n": "PHILO RESTAURANT",
-      "cls": "C",
-      "last": "Sep",
-      "ytd": 1886243,
-      "top_p": "Classic Black Tea @50TB/Box"
-    },
-    {
-      "n": "LOCCA SEA HOUSE",
-      "cls": "C",
-      "last": "Jul",
-      "ytd": 1733334,
-      "top_p": "Tepung Double Zero 1kg/pack"
     }
   ],
   "bal_dorm_d": [
@@ -7448,6 +7532,13 @@ const D = {
       "last": "Jul",
       "ytd": 1310811,
       "top_p": "BALIAN Glass Still (330 ml x 20)"
+    },
+    {
+      "n": "CV PESONA TROPIS SENTOSA",
+      "cls": "C",
+      "last": "Oct",
+      "ytd": 1310811,
+      "top_p": "BALIAN Glass Sparkling (750 ml x 12)"
     },
     {
       "n": "RUPA COFFEE",
@@ -7640,8 +7731,14 @@ const D = {
   "active_m": 72,
   "active_j": 154,
   "skus": 254,
-  "dormant_cnt": 27,
+  "dormant_cnt": 30,
   "churn_risk": [
+    {
+      "n": "BALI NUSA DUA CONVENTION CENTER",
+      "cls": "B",
+      "sp": "Dewi",
+      "drop": 100
+    },
     {
       "n": "PLAGOO HOLIDAY HOTEL",
       "cls": "B",
@@ -7655,68 +7752,118 @@ const D = {
       "drop": 100
     },
     {
-      "n": "BALI NUSA DUA CONVENTION CENTER",
+      "n": "GLAMP NUSA BALI",
       "cls": "B",
       "sp": "Dewi",
-      "drop": 94
-    },
-    {
-      "n": "JUMEIRAH",
-      "cls": "B",
-      "sp": "Dewi",
-      "drop": 81
-    },
-    {
-      "n": "CONRAD HOTEL",
-      "cls": "A",
-      "sp": "Dewi",
-      "drop": 77
-    },
-    {
-      "n": "ULU CLIFF HOUSE",
-      "cls": "A",
-      "sp": "Juni",
       "drop": 73
-    },
-    {
-      "n": "PETRA BINGIN",
-      "cls": "A",
-      "sp": "Juni",
-      "drop": 64
     },
     {
       "n": "COURTYARD MARRIOT HOTEL",
       "cls": "B",
       "sp": "Dewi",
-      "drop": 56
+      "drop": 65
     },
     {
-      "n": "THE BENCH BREWERY ULUWATU",
-      "cls": "B",
+      "n": "PETRA BINGIN",
+      "cls": "A",
       "sp": "Juni",
-      "drop": 50
+      "drop": 59
     },
     {
       "n": "RITZ CARLTON",
       "cls": "A",
       "sp": "Dewi",
-      "drop": 41
+      "drop": 56
+    },
+    {
+      "n": "MERUSAKA NUSA DUA",
+      "cls": "A",
+      "sp": "Dewi",
+      "drop": 55
+    },
+    {
+      "n": "THE BENCH BREWERY ULUWATU",
+      "cls": "B",
+      "sp": "Juni",
+      "drop": 55
+    },
+    {
+      "n": "CONRAD HOTEL",
+      "cls": "A",
+      "sp": "Dewi",
+      "drop": 52
     }
   ],
   "recovery": [
     {
-      "n": "PIZZA MAFIA JIMBARAN",
+      "n": "WHITE ORCHID NUSA DUA",
+      "cls": "C",
+      "sp": "Juni",
+      "gap": 3,
+      "rev": 1129500.0
+    },
+    {
+      "n": "BB52 CENTRAL",
+      "cls": "C",
+      "sp": "Juni",
+      "gap": 3,
+      "rev": 908648.68
+    },
+    {
+      "n": "TABU ULUWATU",
+      "cls": "A",
+      "sp": "Juni",
+      "gap": 4,
+      "rev": 750000.0
+    },
+    {
+      "n": "GOOSEBERRY RESTAURANT",
+      "cls": "C",
+      "sp": "Juni",
+      "gap": 7,
+      "rev": 640000.0
+    },
+    {
+      "n": "NOVOTEL NUSA DUA",
+      "cls": "C",
+      "sp": "Dewi",
+      "gap": 3,
+      "rev": 551594.59
+    },
+    {
+      "n": "SEA BREEZE BY TEBA CAFE",
+      "cls": "C",
+      "sp": "Juni",
+      "gap": 3,
+      "rev": 551351.36
+    },
+    {
+      "n": "KEBAB FALAFEL",
+      "cls": "C",
+      "sp": "Juni",
+      "gap": 5,
+      "rev": 441441.44
+    },
+    {
+      "n": "EL MERKAT RESTO",
+      "cls": "C",
+      "sp": "Juni",
+      "gap": 5,
+      "rev": 329729.73
+    },
+    {
+      "n": "MAGUS WARUNG MELASTI",
       "cls": "C",
       "sp": "Juni",
       "gap": 4,
-      "rev": 887342.3599960001
+      "rev": 329000.0
     },
     {
-      "n": "COFFEE GOGO JIMBARAN",
+      "n": "ANJA JIMBARAN",
       "cls": "C",
-      "sp": "Juni",
-      "gap": 6,
-      "rev": 375902.71
+      "sp": "Dewi",
+      "gap": 4,
+      "rev": 315000.0
     }
   ],
   "single_prod": [
@@ -7855,64 +8002,64 @@ const D = {
   ],
   "aov_drops": [
     {
-      "n": "CONRAD HOTEL",
+      "n": "TABU ULUWATU",
       "cls": "A",
-      "sp": "Dewi",
-      "drop": 84
+      "sp": "Juni",
+      "drop": 100
     },
     {
-      "n": "IMADJI SUNSHINE",
+      "n": "MAGUS WARUNG MELASTI",
       "cls": "C",
       "sp": "Juni",
-      "drop": 84
+      "drop": 91
     },
     {
-      "n": "PIZZERIA ITALIA LABUAN SAIT",
-      "cls": "C",
-      "sp": "Juni",
-      "drop": 82
-    },
-    {
-      "n": "JUMEIRAH",
+      "n": "COURTYARD MARRIOT HOTEL",
       "cls": "B",
       "sp": "Dewi",
-      "drop": 81
-    },
-    {
-      "n": "NECTAR COFFEE & VIENNOISERIE",
-      "cls": "C",
-      "sp": "Juni",
-      "drop": 79
+      "drop": 77
     },
     {
       "n": "GLAMP NUSA BALI",
       "cls": "B",
       "sp": "Dewi",
-      "drop": 70
+      "drop": 75
     },
     {
-      "n": "WHITE ROCK",
+      "n": "HIDE AWAY BEANS & BOOZE",
+      "cls": "C",
+      "sp": "Juni",
+      "drop": 74
+    },
+    {
+      "n": "AGET SUN RESTAURANT",
+      "cls": "C",
+      "sp": "Juni",
+      "drop": 71
+    },
+    {
+      "n": "GOURMET GARAGE (PT. WAHANA BOGA NUSANTARA)",
       "cls": "C",
       "sp": "Juni",
       "drop": 70
     },
     {
-      "n": "GRAND HYATT NUSA DUA",
-      "cls": "B",
-      "sp": "Dewi",
-      "drop": 66
-    },
-    {
-      "n": "THE BENCH BREWERY ULUWATU",
-      "cls": "B",
+      "n": "PT. GARUDA ADHIMATRA INDONESIA",
+      "cls": "C",
       "sp": "Juni",
-      "drop": 66
+      "drop": 69
     },
     {
-      "n": "RITZ CARLTON",
-      "cls": "A",
-      "sp": "Dewi",
+      "n": "DELICATESSEN",
+      "cls": "C",
+      "sp": "Juni",
       "drop": 64
+    },
+    {
+      "n": "EL MERKAT RESTO",
+      "cls": "C",
+      "sp": "Juni",
+      "drop": 62
     }
   ]
 };
