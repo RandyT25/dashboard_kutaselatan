@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:18:17",
+  "generated_at": "2027-01-02T10:19:34",
   "months": [
     "January",
     "February",
@@ -29,7 +29,7 @@
     565691102.3224621,
     579390293.514704
   ],
-  "grand_total": 8201276517.0370455,
+  "grand_total": 8201276517.037045,
   "run_rate": 602765331.8064418,
   "monthly_target": 751581226,
   "target_progress_pct": 80.19962592924611,
@@ -56,7 +56,7 @@
   "current_month_estimated_pct": 77.08951121601113,
   "customer_count": 131,
   "product_count": 184,
-  "top5_pct_of_total": 69.7704381231637,
+  "top5_pct_of_total": 69.77043812316371,
   "top10_pct_of_total": 81.07791444913597,
   "customers": [
     {
@@ -362,9 +362,9 @@
           "total": 65600000.0
         }
       ],
-      "total": 3456936811.3097157,
+      "total": 3456936811.309716,
       "rank": 1,
-      "pct_of_total": 42.151204195205416,
+      "pct_of_total": 42.15120419520543,
       "product_count": 15,
       "status": "flat",
       "mom_pct": -12.5,
@@ -405,7 +405,7 @@
             0.0,
             0.0
           ],
-          "total": 984943037.6
+          "total": 984943037.6000001
         },
         {
           "name": "EMBORG Whipping Cream 200 Ml",
@@ -508,7 +508,7 @@
             3171171.189989,
             3747747.769987
           ],
-          "total": 47567567.849835
+          "total": 47567567.84983499
         },
         {
           "name": "DP Mozzarella 2.5Kg",
@@ -527,7 +527,7 @@
             38042791.325,
             44335583.875
           ],
-          "total": 579508986.65
+          "total": 579508986.6499999
         },
         {
           "name": "Tepung 00 Fusion @25Kg",
@@ -747,9 +747,9 @@
           "total": 3240000.0
         }
       ],
-      "total": 358230982.24977,
+      "total": 358230982.24977005,
       "rank": 4,
-      "pct_of_total": 4.367990537882651,
+      "pct_of_total": 4.367990537882652,
       "product_count": 8,
       "status": "flat",
       "mom_pct": 36.9,
@@ -795,7 +795,7 @@
       ],
       "total": 291100901.71957,
       "rank": 5,
-      "pct_of_total": 3.5494584424125577,
+      "pct_of_total": 3.5494584424125586,
       "product_count": 1,
       "status": "flat",
       "mom_pct": 3.3,
@@ -939,12 +939,12 @@
             4324324.2,
             5189189.04
           ],
-          "total": 81297294.96
+          "total": 81297294.96000001
         }
       ],
       "total": 187720717.559943,
       "rank": 7,
-      "pct_of_total": 2.288920720694864,
+      "pct_of_total": 2.2889207206948643,
       "product_count": 3,
       "status": "declining",
       "mom_pct": 2.7,
@@ -1164,7 +1164,7 @@
             2529730.079952,
             3372973.439936
           ],
-          "total": 19640992.869623
+          "total": 19640992.869622998
         },
         {
           "name": "ELLENKA BARISTA COCONUT MILK 1000ML APL",
@@ -1240,7 +1240,7 @@
             2371171.149953,
             1009008.99998
           ],
-          "total": 10695495.399788
+          "total": 10695495.399788002
         },
         {
           "name": "Masterista Syrup Tropical Lychee 850 Ml",
@@ -1278,7 +1278,7 @@
             0.0,
             0.0
           ],
-          "total": 2871396.4225
+          "total": 2871396.4225000003
         },
         {
           "name": "Flavorista Thai Tea (1000Gr/Pack)",
@@ -1316,7 +1316,7 @@
             403896.399995,
             2827274.799965
           ],
-          "total": 8158707.279898999
+          "total": 8158707.279899
         },
         {
           "name": "Masterista Syrup Blue Lagoon 850ml",
@@ -1340,7 +1340,7 @@
       ],
       "total": 174112896.261803,
       "rank": 9,
-      "pct_of_total": 2.1229975102059653,
+      "pct_of_total": 2.1229975102059657,
       "product_count": 14,
       "status": "growing",
       "mom_pct": 43.8,
@@ -1400,7 +1400,7 @@
             7576576.829971,
             8360360.639968
           ],
-          "total": 39153153.919851996
+          "total": 39153153.919852
         },
         {
           "name": "Tepung Beruang Biru 25Kg 044",
@@ -1441,7 +1441,7 @@
           "total": 1828828.889993
         }
       ],
-      "total": 102045947.64974101,
+      "total": 102045947.649741,
       "rank": 10,
       "pct_of_total": 1.2442690773534377,
       "product_count": 4,
@@ -1587,12 +1587,12 @@
             2594594.52,
             2594594.52
           ],
-          "total": 36756755.7
+          "total": 36756755.70000001
         }
       ],
-      "total": 92252250.46,
+      "total": 92252250.46000001,
       "rank": 12,
-      "pct_of_total": 1.1248523357108906,
+      "pct_of_total": 1.124852335710891,
       "product_count": 3,
       "status": "declining",
       "mom_pct": 18.1,
@@ -1815,7 +1815,7 @@
           "total": 4433334.219867
         }
       ],
-      "total": 76974296.228714,
+      "total": 76974296.22871399,
       "rank": 14,
       "pct_of_total": 0.9385648205960412,
       "product_count": 8,
@@ -1934,7 +1934,7 @@
             1337837.85,
             1427027.04
           ],
-          "total": 7361081.148
+          "total": 7361081.147999999
         },
         {
           "name": "Masterista Syrup Tropical Lychee 850 Ml",
@@ -1953,7 +1953,7 @@
             891891.9,
             981081.09
           ],
-          "total": 5638738.79
+          "total": 5638738.790000001
         },
         {
           "name": "Masterista Syrup Brown Cinnamon 850 Ml",
@@ -2029,7 +2029,7 @@
             356756.76,
             535135.14
           ],
-          "total": 3070090.118
+          "total": 3070090.1180000002
         },
         {
           "name": "Masterista Original Matcha 800Gr",
@@ -2162,7 +2162,7 @@
             198198.2,
             0.0
           ],
-          "total": 693693.7000000001
+          "total": 693693.7
         },
         {
           "name": "Masterista Gourmet Syrup Pineaple 850 Ml",
@@ -2471,7 +2471,7 @@
       ],
       "total": 68564803.8354,
       "rank": 15,
-      "pct_of_total": 0.836025997818338,
+      "pct_of_total": 0.8360259978183382,
       "product_count": 33,
       "status": "growing",
       "mom_pct": 37.5,
@@ -2593,7 +2593,7 @@
       ],
       "total": 68514423.214066,
       "rank": 16,
-      "pct_of_total": 0.8354116956273395,
+      "pct_of_total": 0.8354116956273397,
       "product_count": 5,
       "status": "flat",
       "mom_pct": 42.3,
@@ -2997,7 +2997,7 @@
       ],
       "total": 46192435.017168,
       "rank": 19,
-      "pct_of_total": 0.5632346979303703,
+      "pct_of_total": 0.5632346979303704,
       "product_count": 7,
       "status": "churned",
       "mom_pct": -100.0,
@@ -3043,7 +3043,7 @@
       ],
       "total": 31860000.0,
       "rank": 20,
-      "pct_of_total": 0.3884761101983959,
+      "pct_of_total": 0.38847611019839595,
       "product_count": 1,
       "status": "growing",
       "mom_pct": -28.6,
@@ -3241,7 +3241,7 @@
       ],
       "total": 31235464.969971,
       "rank": 21,
-      "pct_of_total": 0.38086101480767703,
+      "pct_of_total": 0.3808610148076771,
       "product_count": 9,
       "status": "growing",
       "mom_pct": -14.3,
@@ -3580,7 +3580,7 @@
       ],
       "total": 29656840.340882,
       "rank": 23,
-      "pct_of_total": 0.36161249141245166,
+      "pct_of_total": 0.3616124914124517,
       "product_count": 4,
       "status": "flat",
       "mom_pct": 84.4,
@@ -3626,7 +3626,7 @@
       ],
       "total": 28012432.71,
       "rank": 24,
-      "pct_of_total": 0.3415618611542721,
+      "pct_of_total": 0.3415618611542722,
       "product_count": 1,
       "status": "declining",
       "mom_pct": 60.0,
@@ -3691,7 +3691,7 @@
       ],
       "total": 27865000.0,
       "rank": 25,
-      "pct_of_total": 0.3397641811261237,
+      "pct_of_total": 0.3397641811261238,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 66.7,
@@ -4000,7 +4000,7 @@
       ],
       "total": 21527026.739646003,
       "rank": 28,
-      "pct_of_total": 0.26248385473805824,
+      "pct_of_total": 0.2624838547380583,
       "product_count": 5,
       "status": "declining",
       "mom_pct": -66.7,
@@ -4101,9 +4101,9 @@
           "total": 360000.0
         }
       ],
-      "total": 19919099.039984,
+      "total": 19919099.039984003,
       "rank": 29,
-      "pct_of_total": 0.2428780324453731,
+      "pct_of_total": 0.24287803244537315,
       "product_count": 4,
       "status": "declining",
       "mom_pct": 0.0,
@@ -4163,12 +4163,12 @@
             0.0,
             0.0
           ],
-          "total": 6293189.246386
+          "total": 6293189.246386001
         }
       ],
       "total": 19568189.246386,
       "rank": 30,
-      "pct_of_total": 0.23859931079918748,
+      "pct_of_total": 0.23859931079918753,
       "product_count": 2,
       "status": "growing",
       "mom_pct": 14.3,
@@ -4274,7 +4274,7 @@
             720720.719992,
             1081081.079988
           ],
-          "total": 9729729.719892
+          "total": 9729729.719891999
         },
         {
           "name": "Masterista Syrup Vanilla Tradition 850ml",
@@ -4415,7 +4415,7 @@
             0.0,
             0.0
           ],
-          "total": 6070270.3765
+          "total": 6070270.376500001
         },
         {
           "name": "Maestro FF 10x10mm Straight Cut 2.5 Kg",
@@ -4475,7 +4475,7 @@
           "total": 281081.08
         }
       ],
-      "total": 18871526.2765,
+      "total": 18871526.276499998,
       "rank": 33,
       "pct_of_total": 0.23010474329571684,
       "product_count": 8,
@@ -4542,7 +4542,7 @@
       ],
       "total": 18764900.888889,
       "rank": 34,
-      "pct_of_total": 0.2288046360820471,
+      "pct_of_total": 0.22880463608204712,
       "product_count": 2,
       "status": "growing",
       "mom_pct": null,
@@ -4648,7 +4648,7 @@
             540540.539994,
             1081081.079988
           ],
-          "total": 8288288.279908
+          "total": 8288288.279907999
         },
         {
           "name": "Masterista Syrup Classic Caramel 850ml",
@@ -4672,7 +4672,7 @@
       ],
       "total": 16756756.739814,
       "rank": 36,
-      "pct_of_total": 0.20431888505410223,
+      "pct_of_total": 0.20431888505410226,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 118.2,
@@ -4756,7 +4756,7 @@
       ],
       "total": 16715986.48,
       "rank": 37,
-      "pct_of_total": 0.20382176415189504,
+      "pct_of_total": 0.2038217641518951,
       "product_count": 3,
       "status": "growing",
       "mom_pct": 0.0,
@@ -4867,7 +4867,7 @@
       ],
       "total": 16225000.0,
       "rank": 39,
-      "pct_of_total": 0.1978350561195535,
+      "pct_of_total": 0.19783505611955352,
       "product_count": 1,
       "status": "declining",
       "mom_pct": -60.0,
@@ -4984,12 +4984,12 @@
             0.0,
             0.0
           ],
-          "total": 7135135.199976
+          "total": 7135135.199975999
         }
       ],
-      "total": 14070491.329917,
+      "total": 14070491.329916999,
       "rank": 40,
-      "pct_of_total": 0.17156464973089805,
+      "pct_of_total": 0.17156464973089802,
       "product_count": 5,
       "status": "declining",
       "mom_pct": 7.3,
@@ -5114,7 +5114,7 @@
             0.0,
             0.0
           ],
-          "total": 6054053.759904
+          "total": 6054053.759904001
         },
         {
           "name": "Artisan Pure Matcha (500Gr/Pack)",
@@ -5298,7 +5298,7 @@
       ],
       "total": 13382000.0,
       "rank": 43,
-      "pct_of_total": 0.16316972086236453,
+      "pct_of_total": 0.16316972086236456,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 33.3,
@@ -5363,7 +5363,7 @@
       ],
       "total": 13285000.0,
       "rank": 44,
-      "pct_of_total": 0.16198697815397645,
+      "pct_of_total": 0.16198697815397647,
       "product_count": 2,
       "status": "declining",
       "mom_pct": null,
@@ -5423,7 +5423,7 @@
             1027027.079988,
             2567567.69997
           ],
-          "total": 7189189.559916
+          "total": 7189189.559915999
         },
         {
           "name": "Bottegaio Umbro Olio Evo Cucina 5Lt",
@@ -5569,7 +5569,7 @@
       ],
       "total": 12756000.0,
       "rank": 46,
-      "pct_of_total": 0.15553676276493217,
+      "pct_of_total": 0.1555367627649322,
       "product_count": 5,
       "status": "declining",
       "mom_pct": -76.4,
@@ -5629,7 +5629,7 @@
             1081081.08,
             540540.54
           ],
-          "total": 7202702.790000001
+          "total": 7202702.79
         },
         {
           "name": "Gold Box Extra Butter MP341 5 Kg",
@@ -5653,7 +5653,7 @@
       ],
       "total": 12660000.096,
       "rank": 47,
-      "pct_of_total": 0.15436621445089138,
+      "pct_of_total": 0.1543662144508914,
       "product_count": 3,
       "status": "growing",
       "mom_pct": -50.0,
@@ -5737,7 +5737,7 @@
       ],
       "total": 12562440.719999999,
       "rank": 48,
-      "pct_of_total": 0.15317665114574813,
+      "pct_of_total": 0.15317665114574816,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
@@ -5778,12 +5778,12 @@
             0.0,
             0.0
           ],
-          "total": 12523063.4477
+          "total": 12523063.447700001
         }
       ],
-      "total": 12523063.4477,
+      "total": 12523063.447700001,
       "rank": 49,
-      "pct_of_total": 0.15269651525204672,
+      "pct_of_total": 0.15269651525204678,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -5848,7 +5848,7 @@
       ],
       "total": 12509600.0,
       "rank": 50,
-      "pct_of_total": 0.15253235242115046,
+      "pct_of_total": 0.15253235242115049,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -6049,7 +6049,7 @@
             0.0,
             0.0
           ],
-          "total": 3854054.34
+          "total": 3854054.3400000003
         },
         {
           "name": "Masterista Creamer Base (Creamy)",
@@ -6109,9 +6109,9 @@
           "total": 749549.599992
         }
       ],
-      "total": 11984608.489992,
+      "total": 11984608.489991998,
       "rank": 52,
-      "pct_of_total": 0.14613101344766993,
+      "pct_of_total": 0.1461310134476699,
       "product_count": 9,
       "status": "declining",
       "mom_pct": -20.2,
@@ -6157,7 +6157,7 @@
       ],
       "total": 10800000.0,
       "rank": 53,
-      "pct_of_total": 0.1316868170164054,
+      "pct_of_total": 0.13168681701640542,
       "product_count": 1,
       "status": "declining",
       "mom_pct": 100.0,
@@ -6203,7 +6203,7 @@
       ],
       "total": 10319821.35,
       "rank": 54,
-      "pct_of_total": 0.12583189127402256,
+      "pct_of_total": 0.12583189127402258,
       "product_count": 1,
       "status": "flat",
       "mom_pct": -25.0,
@@ -6287,7 +6287,7 @@
       ],
       "total": 9851747.693868,
       "rank": 55,
-      "pct_of_total": 0.12012456443094345,
+      "pct_of_total": 0.12012456443094346,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
@@ -6548,9 +6548,9 @@
           "total": 1056297.329989
         }
       ],
-      "total": 9636365.059931,
+      "total": 9636365.059930999,
       "rank": 57,
-      "pct_of_total": 0.11749835577318668,
+      "pct_of_total": 0.11749835577318667,
       "product_count": 9,
       "status": "growing",
       "mom_pct": -84.5,
@@ -6596,7 +6596,7 @@
       ],
       "total": 9561252.242586,
       "rank": 58,
-      "pct_of_total": 0.11658248838121466,
+      "pct_of_total": 0.11658248838121467,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -6661,7 +6661,7 @@
       ],
       "total": 8905406.459754,
       "rank": 59,
-      "pct_of_total": 0.1085856139742907,
+      "pct_of_total": 0.10858561397429072,
       "product_count": 2,
       "status": "growing",
       "mom_pct": 0.0,
@@ -6789,9 +6789,9 @@
           "total": 6610000.0
         }
       ],
-      "total": 8510900.89,
+      "total": 8510900.889999999,
       "rank": 61,
-      "pct_of_total": 0.10377531927279555,
+      "pct_of_total": 0.10377531927279553,
       "product_count": 2,
       "status": "growing",
       "mom_pct": 349.4,
@@ -6889,7 +6889,7 @@
             135135.14,
             472972.99
           ],
-          "total": 1621621.6800000002
+          "total": 1621621.68
         },
         {
           "name": "Armando Spaghetti 500 Gr/Pack",
@@ -6992,10 +6992,10 @@
             349099.099999,
             698198.199998
           ],
-          "total": 7680180.1999780005
+          "total": 7680180.199978
         }
       ],
-      "total": 7680180.1999780005,
+      "total": 7680180.199978,
       "rank": 63,
       "pct_of_total": 0.09364615598588173,
       "product_count": 1,
@@ -7038,7 +7038,7 @@
             0.0,
             0.0
           ],
-          "total": 6252252.249998
+          "total": 6252252.2499979995
         },
         {
           "name": "Gold Box Extra Butter MP341 5 Kg",
@@ -7103,10 +7103,10 @@
             1664864.879976,
             1664864.879976
           ],
-          "total": 7491891.959892
+          "total": 7491891.959891999
         }
       ],
-      "total": 7491891.959892,
+      "total": 7491891.959891999,
       "rank": 65,
       "pct_of_total": 0.09135031533601636,
       "product_count": 1,
@@ -7173,7 +7173,7 @@
       ],
       "total": 7030000.0,
       "rank": 66,
-      "pct_of_total": 0.08571836329864166,
+      "pct_of_total": 0.08571836329864167,
       "product_count": 2,
       "status": "declining",
       "mom_pct": -50.0,
@@ -7214,7 +7214,7 @@
             0.0,
             0.0
           ],
-          "total": 3310810.8000000003
+          "total": 3310810.8
         },
         {
           "name": "Tepung 00 Fusion @25Kg",
@@ -7276,7 +7276,7 @@
       ],
       "total": 6905405.409991,
       "rank": 67,
-      "pct_of_total": 0.08419915357866488,
+      "pct_of_total": 0.08419915357866489,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -7360,7 +7360,7 @@
       ],
       "total": 6772082.5,
       "rank": 68,
-      "pct_of_total": 0.08257351749976863,
+      "pct_of_total": 0.08257351749976864,
       "product_count": 3,
       "status": "declining",
       "mom_pct": null,
@@ -7401,12 +7401,12 @@
             0.0,
             0.0
           ],
-          "total": 6756756.75
+          "total": 6756756.750000001
         }
       ],
-      "total": 6756756.75,
+      "total": 6756756.750000001,
       "rank": 69,
-      "pct_of_total": 0.08238664720014927,
+      "pct_of_total": 0.08238664720014928,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -7452,7 +7452,7 @@
       ],
       "total": 6659459.519986,
       "rank": 70,
-      "pct_of_total": 0.08120028029968104,
+      "pct_of_total": 0.08120028029968106,
       "product_count": 1,
       "status": "growing",
       "mom_pct": null,
@@ -7517,7 +7517,7 @@
       ],
       "total": 6609986.600000001,
       "rank": 71,
-      "pct_of_total": 0.08059704591436034,
+      "pct_of_total": 0.08059704591436036,
       "product_count": 2,
       "status": "declining",
       "mom_pct": -29.1,
@@ -7582,7 +7582,7 @@
       ],
       "total": 6490000.0,
       "rank": 72,
-      "pct_of_total": 0.07913402244782139,
+      "pct_of_total": 0.0791340224478214,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -7666,7 +7666,7 @@
       ],
       "total": 6435000.0,
       "rank": 73,
-      "pct_of_total": 0.07846339513894154,
+      "pct_of_total": 0.07846339513894156,
       "product_count": 3,
       "status": "flat",
       "mom_pct": 100.0,
@@ -7783,12 +7783,12 @@
             99099.1,
             99099.1
           ],
-          "total": 594594.6000000001
+          "total": 594594.6
         }
       ],
-      "total": 5871229.71,
+      "total": 5871229.710000001,
       "rank": 74,
-      "pct_of_total": 0.0715892178224123,
+      "pct_of_total": 0.07158921782241233,
       "product_count": 5,
       "status": "flat",
       "mom_pct": 0.0,
@@ -7921,7 +7921,7 @@
             0.0,
             416216.219994
           ],
-          "total": 3329729.759952
+          "total": 3329729.7599520003
         },
         {
           "name": "Pristine Classic Cooking Cream 1 Lt",
@@ -8005,7 +8005,7 @@
             303621.62,
             303621.62
           ],
-          "total": 5161567.54
+          "total": 5161567.540000001
         },
         {
           "name": "Masterista Aren Sugar Liquid 1000Gr",
@@ -8027,9 +8027,9 @@
           "total": 52252.25
         }
       ],
-      "total": 5213819.79,
+      "total": 5213819.790000001,
       "rank": 78,
-      "pct_of_total": 0.06357327154094844,
+      "pct_of_total": 0.06357327154094847,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -8094,7 +8094,7 @@
       ],
       "total": 4948648.649999,
       "rank": 79,
-      "pct_of_total": 0.06033998048619443,
+      "pct_of_total": 0.06033998048619445,
       "product_count": 2,
       "status": "churned",
       "mom_pct": -100.0,
@@ -8135,7 +8135,7 @@
             0.0,
             0.0
           ],
-          "total": 4382432.28
+          "total": 4382432.280000001
         },
         {
           "name": "Cap Tikus Original 700ml",
@@ -8241,9 +8241,9 @@
           "total": 425225.24
         }
       ],
-      "total": 4684234.345,
+      "total": 4684234.345000001,
       "rank": 81,
-      "pct_of_total": 0.05711591768999783,
+      "pct_of_total": 0.05711591768999785,
       "product_count": 3,
       "status": "declining",
       "mom_pct": null,
@@ -8401,7 +8401,7 @@
           "total": 513513.539994
         }
       ],
-      "total": 4133945.9939900003,
+      "total": 4133945.99399,
       "rank": 82,
       "pct_of_total": 0.05040612867280216,
       "product_count": 7,
@@ -8444,10 +8444,10 @@
             288288.289999,
             288288.289999
           ],
-          "total": 3459459.4799879994
+          "total": 3459459.479987999
         }
       ],
-      "total": 3459459.4799879994,
+      "total": 3459459.479987999,
       "rank": 83,
       "pct_of_total": 0.04218196365896747,
       "product_count": 1,
@@ -8531,7 +8531,7 @@
           "total": 148500.0
         }
       ],
-      "total": 3252581.0400000005,
+      "total": 3252581.04,
       "rank": 84,
       "pct_of_total": 0.03965944854125089,
       "product_count": 3,
@@ -8579,7 +8579,7 @@
       ],
       "total": 3245000.0,
       "rank": 85,
-      "pct_of_total": 0.039567011223910695,
+      "pct_of_total": 0.0395670112239107,
       "product_count": 1,
       "status": "flat",
       "mom_pct": null,
@@ -8620,12 +8620,12 @@
             0.0,
             0.0
           ],
-          "total": 2969369.44
+          "total": 2969369.4400000004
         }
       ],
-      "total": 2969369.44,
+      "total": 2969369.4400000004,
       "rank": 86,
-      "pct_of_total": 0.03620618612031353,
+      "pct_of_total": 0.036206186120313545,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -8671,7 +8671,7 @@
       ],
       "total": 2917189.2,
       "rank": 87,
-      "pct_of_total": 0.035569940776169824,
+      "pct_of_total": 0.03556994077616983,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -8791,9 +8791,9 @@
           "total": 238738.74
         }
       ],
-      "total": 2803423.43,
+      "total": 2803423.4299999997,
       "rank": 88,
-      "pct_of_total": 0.03418276928202904,
+      "pct_of_total": 0.034182769282029034,
       "product_count": 5,
       "status": "flat",
       "mom_pct": null,
@@ -9081,7 +9081,7 @@
           "total": 666486.4776
         }
       ],
-      "total": 2482126.127594,
+      "total": 2482126.1275939997,
       "rank": 91,
       "pct_of_total": 0.030265119368158334,
       "product_count": 8,
@@ -9260,9 +9260,9 @@
           "total": 53513.519999
         }
       ],
-      "total": 2473040.549993,
+      "total": 2473040.5499930005,
       "rank": 92,
-      "pct_of_total": 0.03015433688713692,
+      "pct_of_total": 0.03015433688713693,
       "product_count": 8,
       "status": "churned",
       "mom_pct": -100.0,
@@ -9303,7 +9303,7 @@
             0.0,
             0.0
           ],
-          "total": 495495.5
+          "total": 495495.50000000006
         },
         {
           "name": "Masterista Syrup Tropical Mango 850 Ml",
@@ -9360,7 +9360,7 @@
             0.0,
             0.0
           ],
-          "total": 495495.5
+          "total": 495495.50000000006
         },
         {
           "name": "Masterista Syrup Natural Mint 850 Ml",
@@ -9384,7 +9384,7 @@
       ],
       "total": 2378378.4,
       "rank": 93,
-      "pct_of_total": 0.029000100107089907,
+      "pct_of_total": 0.029000100107089914,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -9449,7 +9449,7 @@
       ],
       "total": 2261801.8,
       "rank": 94,
-      "pct_of_total": 0.02757865553370151,
+      "pct_of_total": 0.027578655533701518,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -9571,7 +9571,7 @@
       ],
       "total": 2140000.0,
       "rank": 95,
-      "pct_of_total": 0.026093498927324772,
+      "pct_of_total": 0.02609349892732478,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -9712,7 +9712,7 @@
       ],
       "total": 2122927.949995,
       "rank": 96,
-      "pct_of_total": 0.02588533560092631,
+      "pct_of_total": 0.025885335600926318,
       "product_count": 6,
       "status": "new",
       "mom_pct": -26.8,
@@ -9918,7 +9918,7 @@
       ],
       "total": 2096246.878,
       "rank": 98,
-      "pct_of_total": 0.025560007318925656,
+      "pct_of_total": 0.02556000731892566,
       "product_count": 7,
       "status": "growing",
       "mom_pct": 85.8,
@@ -10081,7 +10081,7 @@
             0.0,
             0.0
           ],
-          "total": 480135.14999500004
+          "total": 480135.149995
         },
         {
           "name": "Javanese Jasmine Tea @50TB/Box",
@@ -10124,7 +10124,7 @@
       ],
       "total": 1886243.259989,
       "rank": 100,
-      "pct_of_total": 0.022999386206166615,
+      "pct_of_total": 0.02299938620616662,
       "product_count": 7,
       "status": "churned",
       "mom_pct": null,
@@ -10170,7 +10170,7 @@
       ],
       "total": 1733333.68,
       "rank": 101,
-      "pct_of_total": 0.021134925476530793,
+      "pct_of_total": 0.021134925476530796,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -10311,7 +10311,7 @@
       ],
       "total": 1698067.579999,
       "rank": 102,
-      "pct_of_total": 0.02070491802674247,
+      "pct_of_total": 0.020704918026742472,
       "product_count": 6,
       "status": "new",
       "mom_pct": 45.1,
@@ -10357,7 +10357,7 @@
       ],
       "total": 1500000.0,
       "rank": 103,
-      "pct_of_total": 0.018289835696722972,
+      "pct_of_total": 0.018289835696722975,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -10449,7 +10449,7 @@
       ],
       "total": 1475000.0,
       "rank": 105,
-      "pct_of_total": 0.017985005101777588,
+      "pct_of_total": 0.01798500510177759,
       "product_count": 1,
       "status": "growing",
       "mom_pct": 0.0,
@@ -10495,7 +10495,7 @@
       ],
       "total": 1324324.32,
       "rank": 106,
-      "pct_of_total": 0.016147782814649583,
+      "pct_of_total": 0.016147782814649587,
       "product_count": 1,
       "status": "growing",
       "mom_pct": null,
@@ -10682,7 +10682,7 @@
       ],
       "total": 1120000.0,
       "rank": 108,
-      "pct_of_total": 0.013656410653553153,
+      "pct_of_total": 0.013656410653553155,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -10728,7 +10728,7 @@
       ],
       "total": 1113513.54,
       "rank": 109,
-      "pct_of_total": 0.013577319795117575,
+      "pct_of_total": 0.013577319795117577,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -10850,7 +10850,7 @@
       ],
       "total": 1006450.4599940001,
       "rank": 110,
-      "pct_of_total": 0.012271875700121013,
+      "pct_of_total": 0.012271875700121015,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -11094,7 +11094,7 @@
       ],
       "total": 950327.2535,
       "rank": 112,
-      "pct_of_total": 0.011587552883088667,
+      "pct_of_total": 0.011587552883088669,
       "product_count": 8,
       "status": "churned",
       "mom_pct": null,
@@ -11140,7 +11140,7 @@
       ],
       "total": 885000.0,
       "rank": 113,
-      "pct_of_total": 0.010791003061066553,
+      "pct_of_total": 0.010791003061066555,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -11186,7 +11186,7 @@
       ],
       "total": 882000.0,
       "rank": 114,
-      "pct_of_total": 0.010754423389673107,
+      "pct_of_total": 0.010754423389673109,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -11251,7 +11251,7 @@
       ],
       "total": 849500.0,
       "rank": 115,
-      "pct_of_total": 0.01035814361624411,
+      "pct_of_total": 0.010358143616244112,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -11292,10 +11292,10 @@
             0.0,
             0.0
           ],
-          "total": 783783.9
+          "total": 783783.8999999999
         }
       ],
-      "total": 783783.9,
+      "total": 783783.8999999999,
       "rank": 116,
       "pct_of_total": 0.009556852501824498,
       "product_count": 1,
@@ -11419,7 +11419,7 @@
       ],
       "total": 777931.55,
       "rank": 117,
-      "pct_of_total": 0.009485493488531354,
+      "pct_of_total": 0.009485493488531355,
       "product_count": 5,
       "status": "churned",
       "mom_pct": -100.0,
@@ -11755,7 +11755,7 @@
       ],
       "total": 629000.0,
       "rank": 121,
-      "pct_of_total": 0.007669537768825833,
+      "pct_of_total": 0.0076695377688258334,
       "product_count": 5,
       "status": "new",
       "mom_pct": null,
@@ -11896,7 +11896,7 @@
       ],
       "total": 594594.6,
       "rank": 122,
-      "pct_of_total": 0.007250025026772477,
+      "pct_of_total": 0.0072500250267724786,
       "product_count": 6,
       "status": "churned",
       "mom_pct": null,
@@ -12072,7 +12072,7 @@
       ],
       "total": 371171.18,
       "rank": 125,
-      "pct_of_total": 0.004525773265039191,
+      "pct_of_total": 0.004525773265039192,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12137,7 +12137,7 @@
       ],
       "total": 355855.859999,
       "rank": 126,
-      "pct_of_total": 0.004339030140731841,
+      "pct_of_total": 0.004339030140731842,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12202,7 +12202,7 @@
       ],
       "total": 300310.81,
       "rank": 127,
-      "pct_of_total": 0.003661756915233193,
+      "pct_of_total": 0.003661756915233194,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12305,7 +12305,7 @@
       ],
       "total": 282762.61,
       "rank": 128,
-      "pct_of_total": 0.0034477877853843703,
+      "pct_of_total": 0.003447787785384371,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -12351,7 +12351,7 @@
       ],
       "total": 226200.0,
       "rank": 129,
-      "pct_of_total": 0.002758107223065824,
+      "pct_of_total": 0.0027581072230658246,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12397,7 +12397,7 @@
       ],
       "total": 210000.0,
       "rank": 130,
-      "pct_of_total": 0.002560576997541216,
+      "pct_of_total": 0.0025605769975412165,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12443,7 +12443,7 @@
       ],
       "total": 84000.0,
       "rank": 131,
-      "pct_of_total": 0.0010242307990164863,
+      "pct_of_total": 0.0010242307990164865,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12651,7 +12651,7 @@
       ],
       "total": 46192435.017168,
       "rank": 19,
-      "pct_of_total": 0.5632346979303703,
+      "pct_of_total": 0.5632346979303704,
       "product_count": 7,
       "status": "churned",
       "mom_pct": -100.0,
@@ -12768,7 +12768,7 @@
             0.0,
             0.0
           ],
-          "total": 6070270.3765
+          "total": 6070270.376500001
         },
         {
           "name": "Maestro FF 10x10mm Straight Cut 2.5 Kg",
@@ -12828,7 +12828,7 @@
           "total": 281081.08
         }
       ],
-      "total": 18871526.2765,
+      "total": 18871526.276499998,
       "rank": 33,
       "pct_of_total": 0.23010474329571684,
       "product_count": 8,
@@ -12979,7 +12979,7 @@
       ],
       "total": 12562440.719999999,
       "rank": 48,
-      "pct_of_total": 0.15317665114574813,
+      "pct_of_total": 0.15317665114574816,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
@@ -13020,12 +13020,12 @@
             0.0,
             0.0
           ],
-          "total": 12523063.4477
+          "total": 12523063.447700001
         }
       ],
-      "total": 12523063.4477,
+      "total": 12523063.447700001,
       "rank": 49,
-      "pct_of_total": 0.15269651525204672,
+      "pct_of_total": 0.15269651525204678,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -13090,7 +13090,7 @@
       ],
       "total": 12509600.0,
       "rank": 50,
-      "pct_of_total": 0.15253235242115046,
+      "pct_of_total": 0.15253235242115049,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -13174,7 +13174,7 @@
       ],
       "total": 9851747.693868,
       "rank": 55,
-      "pct_of_total": 0.12012456443094345,
+      "pct_of_total": 0.12012456443094346,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
@@ -13285,7 +13285,7 @@
       ],
       "total": 9561252.242586,
       "rank": 58,
-      "pct_of_total": 0.11658248838121466,
+      "pct_of_total": 0.11658248838121467,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -13391,7 +13391,7 @@
             0.0,
             0.0
           ],
-          "total": 6252252.249998
+          "total": 6252252.2499979995
         },
         {
           "name": "Gold Box Extra Butter MP341 5 Kg",
@@ -13456,7 +13456,7 @@
             0.0,
             0.0
           ],
-          "total": 3310810.8000000003
+          "total": 3310810.8
         },
         {
           "name": "Tepung 00 Fusion @25Kg",
@@ -13518,7 +13518,7 @@
       ],
       "total": 6905405.409991,
       "rank": 67,
-      "pct_of_total": 0.08419915357866488,
+      "pct_of_total": 0.08419915357866489,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -13559,12 +13559,12 @@
             0.0,
             0.0
           ],
-          "total": 6756756.75
+          "total": 6756756.750000001
         }
       ],
-      "total": 6756756.75,
+      "total": 6756756.750000001,
       "rank": 69,
-      "pct_of_total": 0.08238664720014927,
+      "pct_of_total": 0.08238664720014928,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -13675,7 +13675,7 @@
       ],
       "total": 4948648.649999,
       "rank": 79,
-      "pct_of_total": 0.06033998048619443,
+      "pct_of_total": 0.06033998048619445,
       "product_count": 2,
       "status": "churned",
       "mom_pct": -100.0,
@@ -13716,7 +13716,7 @@
             0.0,
             0.0
           ],
-          "total": 4382432.28
+          "total": 4382432.280000001
         },
         {
           "name": "Cap Tikus Original 700ml",
@@ -13822,7 +13822,7 @@
           "total": 148500.0
         }
       ],
-      "total": 3252581.0400000005,
+      "total": 3252581.04,
       "rank": 84,
       "pct_of_total": 0.03965944854125089,
       "product_count": 3,
@@ -13865,12 +13865,12 @@
             0.0,
             0.0
           ],
-          "total": 2969369.44
+          "total": 2969369.4400000004
         }
       ],
-      "total": 2969369.44,
+      "total": 2969369.4400000004,
       "rank": 86,
-      "pct_of_total": 0.03620618612031353,
+      "pct_of_total": 0.036206186120313545,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -13916,7 +13916,7 @@
       ],
       "total": 2917189.2,
       "rank": 87,
-      "pct_of_total": 0.035569940776169824,
+      "pct_of_total": 0.03556994077616983,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -14204,9 +14204,9 @@
           "total": 53513.519999
         }
       ],
-      "total": 2473040.549993,
+      "total": 2473040.5499930005,
       "rank": 92,
-      "pct_of_total": 0.03015433688713692,
+      "pct_of_total": 0.03015433688713693,
       "product_count": 8,
       "status": "churned",
       "mom_pct": -100.0,
@@ -14247,7 +14247,7 @@
             0.0,
             0.0
           ],
-          "total": 495495.5
+          "total": 495495.50000000006
         },
         {
           "name": "Masterista Syrup Tropical Mango 850 Ml",
@@ -14304,7 +14304,7 @@
             0.0,
             0.0
           ],
-          "total": 495495.5
+          "total": 495495.50000000006
         },
         {
           "name": "Masterista Syrup Natural Mint 850 Ml",
@@ -14328,7 +14328,7 @@
       ],
       "total": 2378378.4,
       "rank": 93,
-      "pct_of_total": 0.029000100107089907,
+      "pct_of_total": 0.029000100107089914,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -14393,7 +14393,7 @@
       ],
       "total": 2261801.8,
       "rank": 94,
-      "pct_of_total": 0.02757865553370151,
+      "pct_of_total": 0.027578655533701518,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -14515,7 +14515,7 @@
       ],
       "total": 2140000.0,
       "rank": 95,
-      "pct_of_total": 0.026093498927324772,
+      "pct_of_total": 0.02609349892732478,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -14678,7 +14678,7 @@
             0.0,
             0.0
           ],
-          "total": 480135.14999500004
+          "total": 480135.149995
         },
         {
           "name": "Javanese Jasmine Tea @50TB/Box",
@@ -14721,7 +14721,7 @@
       ],
       "total": 1886243.259989,
       "rank": 100,
-      "pct_of_total": 0.022999386206166615,
+      "pct_of_total": 0.02299938620616662,
       "product_count": 7,
       "status": "churned",
       "mom_pct": null,
@@ -14767,7 +14767,7 @@
       ],
       "total": 1733333.68,
       "rank": 101,
-      "pct_of_total": 0.021134925476530793,
+      "pct_of_total": 0.021134925476530796,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -14813,7 +14813,7 @@
       ],
       "total": 1500000.0,
       "rank": 103,
-      "pct_of_total": 0.018289835696722972,
+      "pct_of_total": 0.018289835696722975,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15046,7 +15046,7 @@
       ],
       "total": 1120000.0,
       "rank": 108,
-      "pct_of_total": 0.013656410653553153,
+      "pct_of_total": 0.013656410653553155,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15092,7 +15092,7 @@
       ],
       "total": 1113513.54,
       "rank": 109,
-      "pct_of_total": 0.013577319795117575,
+      "pct_of_total": 0.013577319795117577,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15214,7 +15214,7 @@
       ],
       "total": 1006450.4599940001,
       "rank": 110,
-      "pct_of_total": 0.012271875700121013,
+      "pct_of_total": 0.012271875700121015,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -15393,7 +15393,7 @@
       ],
       "total": 950327.2535,
       "rank": 112,
-      "pct_of_total": 0.011587552883088667,
+      "pct_of_total": 0.011587552883088669,
       "product_count": 8,
       "status": "churned",
       "mom_pct": null,
@@ -15439,7 +15439,7 @@
       ],
       "total": 885000.0,
       "rank": 113,
-      "pct_of_total": 0.010791003061066553,
+      "pct_of_total": 0.010791003061066555,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15485,7 +15485,7 @@
       ],
       "total": 882000.0,
       "rank": 114,
-      "pct_of_total": 0.010754423389673107,
+      "pct_of_total": 0.010754423389673109,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15550,7 +15550,7 @@
       ],
       "total": 849500.0,
       "rank": 115,
-      "pct_of_total": 0.01035814361624411,
+      "pct_of_total": 0.010358143616244112,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15591,10 +15591,10 @@
             0.0,
             0.0
           ],
-          "total": 783783.9
+          "total": 783783.8999999999
         }
       ],
-      "total": 783783.9,
+      "total": 783783.8999999999,
       "rank": 116,
       "pct_of_total": 0.009556852501824498,
       "product_count": 1,
@@ -15718,7 +15718,7 @@
       ],
       "total": 777931.55,
       "rank": 117,
-      "pct_of_total": 0.009485493488531354,
+      "pct_of_total": 0.009485493488531355,
       "product_count": 5,
       "status": "churned",
       "mom_pct": -100.0,
@@ -15989,7 +15989,7 @@
       ],
       "total": 594594.6,
       "rank": 122,
-      "pct_of_total": 0.007250025026772477,
+      "pct_of_total": 0.0072500250267724786,
       "product_count": 6,
       "status": "churned",
       "mom_pct": null,
@@ -16165,7 +16165,7 @@
       ],
       "total": 371171.18,
       "rank": 125,
-      "pct_of_total": 0.004525773265039191,
+      "pct_of_total": 0.004525773265039192,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -16230,7 +16230,7 @@
       ],
       "total": 355855.859999,
       "rank": 126,
-      "pct_of_total": 0.004339030140731841,
+      "pct_of_total": 0.004339030140731842,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -16295,7 +16295,7 @@
       ],
       "total": 300310.81,
       "rank": 127,
-      "pct_of_total": 0.003661756915233193,
+      "pct_of_total": 0.003661756915233194,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -16398,7 +16398,7 @@
       ],
       "total": 282762.61,
       "rank": 128,
-      "pct_of_total": 0.0034477877853843703,
+      "pct_of_total": 0.003447787785384371,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -16444,7 +16444,7 @@
       ],
       "total": 226200.0,
       "rank": 129,
-      "pct_of_total": 0.002758107223065824,
+      "pct_of_total": 0.0027581072230658246,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -16490,7 +16490,7 @@
       ],
       "total": 210000.0,
       "rank": 130,
-      "pct_of_total": 0.002560576997541216,
+      "pct_of_total": 0.0025605769975412165,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -16536,7 +16536,7 @@
       ],
       "total": 84000.0,
       "rank": 131,
-      "pct_of_total": 0.0010242307990164863,
+      "pct_of_total": 0.0010242307990164865,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -16584,7 +16584,7 @@
       ],
       "total": 291100901.71957,
       "rank": 5,
-      "pct_of_total": 3.5494584424125577,
+      "pct_of_total": 3.5494584424125586,
       "product_count": 1,
       "status": "flat",
       "mom_pct": 3.3,
@@ -16825,7 +16825,7 @@
       ],
       "total": 31860000.0,
       "rank": 20,
-      "pct_of_total": 0.3884761101983959,
+      "pct_of_total": 0.38847611019839595,
       "product_count": 1,
       "status": "growing",
       "mom_pct": -28.6,
@@ -16871,7 +16871,7 @@
       ],
       "total": 28012432.71,
       "rank": 24,
-      "pct_of_total": 0.3415618611542721,
+      "pct_of_total": 0.3415618611542722,
       "product_count": 1,
       "status": "declining",
       "mom_pct": 60.0,
@@ -16936,7 +16936,7 @@
       ],
       "total": 27865000.0,
       "rank": 25,
-      "pct_of_total": 0.3397641811261237,
+      "pct_of_total": 0.3397641811261238,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 66.7,
@@ -16996,12 +16996,12 @@
             0.0,
             0.0
           ],
-          "total": 6293189.246386
+          "total": 6293189.246386001
         }
       ],
       "total": 19568189.246386,
       "rank": 30,
-      "pct_of_total": 0.23859931079918748,
+      "pct_of_total": 0.23859931079918753,
       "product_count": 2,
       "status": "growing",
       "mom_pct": 14.3,
@@ -17107,7 +17107,7 @@
             720720.719992,
             1081081.079988
           ],
-          "total": 9729729.719892
+          "total": 9729729.719891999
         },
         {
           "name": "Masterista Syrup Vanilla Tradition 850ml",
@@ -17196,7 +17196,7 @@
       ],
       "total": 18764900.888889,
       "rank": 34,
-      "pct_of_total": 0.2288046360820471,
+      "pct_of_total": 0.22880463608204712,
       "product_count": 2,
       "status": "growing",
       "mom_pct": null,
@@ -17302,7 +17302,7 @@
             540540.539994,
             1081081.079988
           ],
-          "total": 8288288.279908
+          "total": 8288288.279907999
         },
         {
           "name": "Masterista Syrup Classic Caramel 850ml",
@@ -17326,7 +17326,7 @@
       ],
       "total": 16756756.739814,
       "rank": 36,
-      "pct_of_total": 0.20431888505410223,
+      "pct_of_total": 0.20431888505410226,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 118.2,
@@ -17372,7 +17372,7 @@
       ],
       "total": 16225000.0,
       "rank": 39,
-      "pct_of_total": 0.1978350561195535,
+      "pct_of_total": 0.19783505611955352,
       "product_count": 1,
       "status": "declining",
       "mom_pct": -60.0,
@@ -17483,7 +17483,7 @@
       ],
       "total": 13382000.0,
       "rank": 43,
-      "pct_of_total": 0.16316972086236453,
+      "pct_of_total": 0.16316972086236456,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 33.3,
@@ -17548,7 +17548,7 @@
       ],
       "total": 13285000.0,
       "rank": 44,
-      "pct_of_total": 0.16198697815397645,
+      "pct_of_total": 0.16198697815397647,
       "product_count": 2,
       "status": "declining",
       "mom_pct": null,
@@ -17659,7 +17659,7 @@
       ],
       "total": 10800000.0,
       "rank": 53,
-      "pct_of_total": 0.1316868170164054,
+      "pct_of_total": 0.13168681701640542,
       "product_count": 1,
       "status": "declining",
       "mom_pct": 100.0,
@@ -17705,7 +17705,7 @@
       ],
       "total": 10319821.35,
       "rank": 54,
-      "pct_of_total": 0.12583189127402256,
+      "pct_of_total": 0.12583189127402258,
       "product_count": 1,
       "status": "flat",
       "mom_pct": -25.0,
@@ -17770,7 +17770,7 @@
       ],
       "total": 8905406.459754,
       "rank": 59,
-      "pct_of_total": 0.1085856139742907,
+      "pct_of_total": 0.10858561397429072,
       "product_count": 2,
       "status": "growing",
       "mom_pct": 0.0,
@@ -17833,9 +17833,9 @@
           "total": 6610000.0
         }
       ],
-      "total": 8510900.89,
+      "total": 8510900.889999999,
       "rank": 61,
-      "pct_of_total": 0.10377531927279555,
+      "pct_of_total": 0.10377531927279553,
       "product_count": 2,
       "status": "growing",
       "mom_pct": 349.4,
@@ -17876,10 +17876,10 @@
             349099.099999,
             698198.199998
           ],
-          "total": 7680180.1999780005
+          "total": 7680180.199978
         }
       ],
-      "total": 7680180.1999780005,
+      "total": 7680180.199978,
       "rank": 63,
       "pct_of_total": 0.09364615598588173,
       "product_count": 1,
@@ -17922,10 +17922,10 @@
             1664864.879976,
             1664864.879976
           ],
-          "total": 7491891.959892
+          "total": 7491891.959891999
         }
       ],
-      "total": 7491891.959892,
+      "total": 7491891.959891999,
       "rank": 65,
       "pct_of_total": 0.09135031533601636,
       "product_count": 1,
@@ -17992,7 +17992,7 @@
       ],
       "total": 7030000.0,
       "rank": 66,
-      "pct_of_total": 0.08571836329864166,
+      "pct_of_total": 0.08571836329864167,
       "product_count": 2,
       "status": "declining",
       "mom_pct": -50.0,
@@ -18038,7 +18038,7 @@
       ],
       "total": 6659459.519986,
       "rank": 70,
-      "pct_of_total": 0.08120028029968104,
+      "pct_of_total": 0.08120028029968106,
       "product_count": 1,
       "status": "growing",
       "mom_pct": null,
@@ -18103,7 +18103,7 @@
       ],
       "total": 6609986.600000001,
       "rank": 71,
-      "pct_of_total": 0.08059704591436034,
+      "pct_of_total": 0.08059704591436036,
       "product_count": 2,
       "status": "declining",
       "mom_pct": -29.1,
@@ -18168,7 +18168,7 @@
       ],
       "total": 6490000.0,
       "rank": 72,
-      "pct_of_total": 0.07913402244782139,
+      "pct_of_total": 0.0791340224478214,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -18255,7 +18255,7 @@
             303621.62,
             303621.62
           ],
-          "total": 5161567.54
+          "total": 5161567.540000001
         },
         {
           "name": "Masterista Aren Sugar Liquid 1000Gr",
@@ -18277,9 +18277,9 @@
           "total": 52252.25
         }
       ],
-      "total": 5213819.79,
+      "total": 5213819.790000001,
       "rank": 78,
-      "pct_of_total": 0.06357327154094844,
+      "pct_of_total": 0.06357327154094847,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -18320,10 +18320,10 @@
             288288.289999,
             288288.289999
           ],
-          "total": 3459459.4799879994
+          "total": 3459459.479987999
         }
       ],
-      "total": 3459459.4799879994,
+      "total": 3459459.479987999,
       "rank": 83,
       "pct_of_total": 0.04218196365896747,
       "product_count": 1,
@@ -18371,7 +18371,7 @@
       ],
       "total": 3245000.0,
       "rank": 85,
-      "pct_of_total": 0.039567011223910695,
+      "pct_of_total": 0.0395670112239107,
       "product_count": 1,
       "status": "flat",
       "mom_pct": null,
@@ -18463,7 +18463,7 @@
       ],
       "total": 1475000.0,
       "rank": 105,
-      "pct_of_total": 0.017985005101777588,
+      "pct_of_total": 0.01798500510177759,
       "product_count": 1,
       "status": "growing",
       "mom_pct": 0.0,
@@ -18509,7 +18509,7 @@
       ],
       "total": 1324324.32,
       "rank": 106,
-      "pct_of_total": 0.016147782814649583,
+      "pct_of_total": 0.016147782814649587,
       "product_count": 1,
       "status": "growing",
       "mom_pct": null,
@@ -18592,13 +18592,13 @@
     {
       "name": "Allana Tenderloin Whole",
       "category": "Frozen Meat",
-      "total": 995842937.6,
+      "total": 995842937.6000001,
       "customer_count": 4
     },
     {
       "name": "DP Mozzarella 2.5Kg",
       "category": "Dairy",
-      "total": 700788261.25,
+      "total": 700788261.2499999,
       "customer_count": 2
     },
     {
@@ -18658,7 +18658,7 @@
     {
       "name": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
       "category": "Dry Goods",
-      "total": 130891889.15984999,
+      "total": 130891889.15985002,
       "customer_count": 10
     },
     {
@@ -18778,13 +18778,13 @@
     {
       "name": "Masterista Syrup Tropical Lychee 850 Ml",
       "category": "Beverage",
-      "total": 14153333.389999999,
+      "total": 14153333.39,
       "customer_count": 5
     },
     {
       "name": "Masterista Japanese Matcha Powder Premium 500 Ml",
       "category": "Beverage",
-      "total": 13428324.446370998,
+      "total": 13428324.446371,
       "customer_count": 3
     },
     {
@@ -18826,13 +18826,13 @@
     {
       "name": "Gold Box Extra Butter MP341 5 Kg",
       "category": "Bakery",
-      "total": 11020000.107700001,
+      "total": 11020000.107700003,
       "customer_count": 4
     },
     {
       "name": "Masterista Sweet Sauce Caramel 500 Gr",
       "category": "Beverage",
-      "total": 10695495.399788,
+      "total": 10695495.399788002,
       "customer_count": 1
     },
     {
@@ -18886,7 +18886,7 @@
     {
       "name": "Masterista Syrup Butterscotch 850 Ml",
       "category": "Beverage",
-      "total": 7361081.148,
+      "total": 7361081.147999999,
       "customer_count": 1
     },
     {
@@ -18916,7 +18916,7 @@
     {
       "name": "EMBORG Perfect Pasta 1L",
       "category": "Dairy",
-      "total": 6819819.879935999,
+      "total": 6819819.879936,
       "customer_count": 6
     },
     {
@@ -18952,7 +18952,7 @@
     {
       "name": "Artisan Pure Matcha (500Gr/Pack)",
       "category": "Beverage",
-      "total": 5381982.109999999,
+      "total": 5381982.11,
       "customer_count": 5
     },
     {
@@ -18970,7 +18970,7 @@
     {
       "name": "Cap Tikus Original 320ml",
       "category": "Beverage",
-      "total": 4382432.28,
+      "total": 4382432.280000001,
       "customer_count": 1
     },
     {
@@ -19000,7 +19000,7 @@
     {
       "name": "Premium Crincle Cut Fries 2 Kg",
       "category": "Frozen Fries",
-      "total": 3854054.34,
+      "total": 3854054.3400000003,
       "customer_count": 1
     },
     {
@@ -19036,7 +19036,7 @@
     {
       "name": "Tepung Beruang Emas @25Kg/Sack",
       "category": "Bakery",
-      "total": 3310810.8000000003,
+      "total": 3310810.8,
       "customer_count": 1
     },
     {
@@ -19060,7 +19060,7 @@
     {
       "name": "Masterista Cold Foam Sea Salt 500 Gr",
       "category": "Beverage",
-      "total": 2871396.4225,
+      "total": 2871396.4225000003,
       "customer_count": 1
     },
     {
@@ -19198,7 +19198,7 @@
     {
       "name": "Armando Spaghetti Nero 500 Gr/Pack",
       "category": "Dry Goods",
-      "total": 1621621.6800000002,
+      "total": 1621621.68,
       "customer_count": 1
     },
     {
@@ -19240,7 +19240,7 @@
     {
       "name": "Masterista Syrup Passion Fruit 850 Ml",
       "category": "Beverage",
-      "total": 1486486.5,
+      "total": 1486486.5000000002,
       "customer_count": 3
     },
     {
@@ -19324,7 +19324,7 @@
     {
       "name": "Classic Black Tea @50TB/Box",
       "category": "Beverage",
-      "total": 864243.2699910001,
+      "total": 864243.269991,
       "customer_count": 3
     },
     {
@@ -19378,7 +19378,7 @@
     {
       "name": "Masterista Syrup RUM 850 Ml",
       "category": "Beverage",
-      "total": 594594.6000000001,
+      "total": 594594.6,
       "customer_count": 1
     },
     {
@@ -19691,7 +19691,7 @@
   "categories": [
     {
       "category": "Frozen Meat",
-      "total": 4063107436.1
+      "total": 4063107436.1000004
     },
     {
       "category": "Bakery",
@@ -19707,7 +19707,7 @@
     },
     {
       "category": "Beverage",
-      "total": 358203146.49051493
+      "total": 358203146.49051505
     },
     {
       "category": "Dry Goods",
@@ -19735,21 +19735,21 @@
       "cls": "A",
       "accs": 9,
       "rev": 6547378011,
-      "pct": 79.83364537178254,
+      "pct": 79.83364537178255,
       "strat": "Top tier — Protect & Grow"
     },
     {
       "cls": "B",
       "accs": 33,
       "rev": 1238424748,
-      "pct": 15.100390114741892,
+      "pct": 15.100390114741893,
       "strat": "Middle — Upsell"
     },
     {
       "cls": "C",
       "accs": 89,
       "rev": 415473758,
-      "pct": 5.065964513475583,
+      "pct": 5.065964513475584,
       "strat": "Long tail — Review"
     }
   ],
