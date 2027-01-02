@@ -37,9 +37,8 @@ else:
     by_year = {y: max((c for c in candidates if _year(c) == y), key=_xlsx_key)
                for y in {_year(c) for c in candidates}}
     newest = max(by_year)
-    # older years go to data-<year>.js, the newest stays data.js
+    # every year gets data-<year>.js (for ?y=<year>); data.js is the newest
     for y, f in by_year.items():
-        if y != newest:
             subprocess.run([sys.executable, __file__, f, f"data-{y}.js", ",".join(map(str, sorted(by_year)))], check=True)
     XLSX = Path(by_year[newest])
     YEARS = sorted(by_year)

@@ -7948,25 +7948,25 @@ const D = {
       "n": "PARADISUS BY MELIA NUSA DUA",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 3585029472.2491894
+      "rev": 3585029472.249189
     },
     {
       "n": "BAMBU BALI ULUWATU",
       "cls": "A",
       "sp": "Juni",
-      "rev": 3456936811.309716
+      "rev": 3456936811.3097157
     },
     {
       "n": "PT. GRAHA ALAM LESTARI",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 2335419258.898957
+      "rev": 2335419258.8989573
     },
     {
       "n": "INTERCONTINENTAL BALI RESORT",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1935535059.3797626
+      "rev": 1935535059.379763
     },
     {
       "n": "HILTON HOTEL",
@@ -7978,7 +7978,7 @@ const D = {
       "n": "CONRAD HOTEL",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 1426534953.3066778
+      "rev": 1426534953.306678
     },
     {
       "n": "BULGARI",
@@ -7996,7 +7996,7 @@ const D = {
       "n": "FOUR SEASON RESORT BALI",
       "cls": "A",
       "sp": "Dewi",
-      "rev": 736447082.5600001
+      "rev": 736447082.56
     },
     {
       "n": "THE WESTIN RESORT NUSA DUA",
